@@ -6,26 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const offcanvas = document.getElementById("mobileMenu")
   const bootstrap = window.bootstrap // Declare the bootstrap variable
 
-  // Navbar scroll effect
-  let lastScrollTop = 0
-  window.addEventListener("scroll", () => {
-    const scrollTop = window.pageYOffset || document.documentElement.scrollTop
 
-    if (scrollTop > 50) {
-      navbar.classList.add("scrolled")
-    } else {
-      navbar.classList.remove("scrolled")
-    }
-
-    // Hide navbar on scroll down, show on scroll up
-    if (scrollTop > lastScrollTop && scrollTop > 100) {
-      navbar.style.transform = "translateY(-100%)"
-    } else {
-      navbar.style.transform = "translateY(0)"
-    }
-
-    lastScrollTop = scrollTop
-  })
 
   // Active link management for desktop
   navLinks.forEach((link) => {
