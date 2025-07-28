@@ -1,0 +1,12 @@
+.intro-section {
+  padding: 1rem 0 12rem 0;
+  background: linear-gradient(135deg, #fefefe 0%, #f7f3ff 100%);
+}
+
+.img-container {
+  padding: 1rem;
+}
+
+.intro-section p {
+    word-spacing: 0.7rem;
+}

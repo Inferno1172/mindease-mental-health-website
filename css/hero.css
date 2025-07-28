@@ -1,15 +1,11 @@
 /* Hero Section */
 .hero-section {
-  padding: 1rem 0 4rem 0; /* Reduced top padding to move section up */
-  min-height: 70vh; /* Reduced from 80vh to 70vh */
+  padding: 1rem 0 0 0; /* Remove bottom padding */
+  min-height: 90vh;
   display: flex;
   align-items: center;
-  background: linear-gradient(135deg, #fefefe 0%, #f7f3ff 100%);
 }
 
-.min-vh-75 {
-  min-height: 65vh; /* Reduced from 75vh to 65vh */
-}
 
 /* Text Content Styling */
 .hero-text {
