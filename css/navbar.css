@@ -38,7 +38,7 @@ html {
 
 /* ===== NAVBAR BASE ===== */
 .navbar {
-  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%) !important;
+  background: linear-gradient(135deg, #9b27b0e6 0%, #7b1fa2da 100%) !important;
   backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   box-shadow: var(--shadow);
