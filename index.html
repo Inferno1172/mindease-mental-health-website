@@ -13,6 +13,7 @@
    <link rel="stylesheet" href="css/body.css">
    <link rel="stylesheet" href="css/mission.css">
    <link rel="stylesheet" href="css/features.css">
+   <link rel="stylesheet" href="css/mindfulness.css">
 
 </head>
 <body>
@@ -140,7 +141,7 @@
           <p class="hero-subtitle mt-5">
             Let's improve mental well-being through awareness, support, and positivity!
           </p>
-          <div class="hero-cta mt-5">
+          <div class="hero-cta mt-5 gap-5">
             <button class="btn btn-primary">Get Started</button>
             <button class="btn btn-outline-secondary">Learn More</button>
           </div>
@@ -210,13 +211,78 @@
         </div>
     </section>
 
+  <section class="mindfulness-section">
+    <div class="py-5 min-vh-100 d-flex align-items-center">
+        <div class="floating-particles" id="particles"></div>
+        
+        <div class="container">
+            <div class="text-center text-dark">
+              <div class="row"> 
+                <div class="col-lg-6">
+                  <h1 class="fw-bold hero-title mt-5">Mindful <span class="name-text">Breathing</span></h1>
+          
+                  <p class="hero-subtitle text-center mt-5">
+                    This breathing pattern technique is a form of <em>Pranayama</em>, which is the practice of breath regulation, it is common in yoga.
+                  </p>
+                </div>
+          
+                <div class="col-lg-6 bg-light rounded-4 p-4 p-md-5 border border-2 shadow-sm mx-auto" style="max-width: 500px;">
+                    <div class="bg-white p-3 rounded-3 border border-2 mb-4">
+                        <h4 class="mb-3 text-dark">4-7-8 Breathing Technique</h4>
+                        <p class="mb-0 text-muted">Inhale for 4 counts, hold for 7 counts, exhale for 8 counts</p>
+                    </div>
+                    
+                    <div class="d-flex justify-content-around mb-4 flex-wrap gap-3">
+                        <div class="step bg-white p-3 rounded-3 border border-2 text-center" id="inhale-step" style="min-width: 120px;">
+                            <span class="d-block display-5 fw-bold text-dark">4</span>
+                            <div class="small text-muted text-uppercase fw-semibold mt-2">Inhale</div>
+                        </div>
+                        <div class="step bg-white p-3 rounded-3 border border-2 text-center" id="hold-step" style="min-width: 120px;">
+                            <span class="d-block display-5 fw-bold text-dark">7</span>
+                            <div class="small text-muted text-uppercase fw-semibold mt-2">Hold</div>
+                        </div>
+                        <div class="step bg-white p-3 rounded-3 border border-2 text-center" id="exhale-step" style="min-width: 120px;">
+                            <span class="d-block display-5 fw-bold text-dark">8</span>
+                            <div class="small text-muted text-uppercase fw-semibold mt-2">Exhale</div>
+                        </div>
+                    </div>
+                    
+                    <div class="breathing-circle bg-white border border-3 border-secondary rounded-circle mx-auto mb-4 d-flex align-items-center justify-content-center" id="breathing-circle">
+                        <div class="text-center">
+                            <div class="display-3 fw-bold mb-2 text-dark" id="phase-counter">4</div>
+                            <div class="h5 text-dark d-flex align-items-center justify-content-center" style="min-height: 2rem;" id="instruction-text">Press Start</div>
+                        </div>
+                    </div>
+                    
+                    <div class="progress mb-4" style="height: 6px;">
+                        <div class="progress-bar bg-secondary" role="progressbar" style="width: 0%;" id="progress-fill"></div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <button class="btn btn-primary btn-lg rounded-pill px-4 me-2" id="start-btn">Start Session</button>
+                        <button class="btn btn-outline-secondary btn-lg rounded-pill px-4" id="reset-btn">Reset</button>
+                    </div>
+                    
+                    <div class="d-flex justify-content-between align-items-center text-muted small">
+                        <span id="cycle-count">Cycle: 0/3</span>
+                        <span id="time-remaining">1:00</span>
+                    </div>
+                </div>
+              </div>
+            </div>
+        </div>
+      </div>
+  </section>
 
+
+  </main>
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
   <script src="script/navbar.js"></script>
   <script src="script/features.js"></script>
   <script src="script/counter.js"></script>
-  
+  <script src="script/mindfulness.js"></script>
+
 </body>
 </html>
