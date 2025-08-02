@@ -313,15 +313,6 @@
     margin: 0 1rem;
   }
   
-  /* Reduce animation intensity on mobile */
-  @keyframes autoScale {
-    0%, 100% {
-      transform: scale(1);
-    }
-    50% {
-      transform: scale(1.02);
-    }
-  }
 }
 
 /* Portrait orientation adjustments */
