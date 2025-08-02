@@ -275,6 +275,11 @@ html {
   color: var(--light-text) !important;
 }
 
+
+.mobile-nav-link .mobile-link-content i {
+  color: white;
+}
+
 .link-arrow {
   font-size: 0.8rem;
   opacity: 0.6;
@@ -297,9 +302,6 @@ html {
   transform: translateX(8px) translateY(-2px);
 }
 
-.cta-mobile .mobile-link-content i {
-  color: white;
-}
 
 /* ===== MOBILE FOOTER ===== */
 .mobile-footer {
