@@ -152,12 +152,12 @@
   }
   
   .hero-title {
-    font-size: 2.2rem;
+    font-size: 2.1rem;
     padding-top: 2rem;
   }
   
   .hero-subtitle {
-    font-size: 1.15rem;
+    font-size: 1.1rem;
     max-width: 100%;
   }
   
@@ -171,10 +171,8 @@
   
   
   .image-container {
-    padding-top: 1rem;
     max-width: 100%;
     aspect-ratio: 16/9;
-    margin: 0 1rem;
   }
   
 }
