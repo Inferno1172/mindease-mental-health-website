@@ -18,13 +18,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
       // Add active class to clicked link
       this.classList.add("active")
-
-      // Smooth scroll to section (if sections exist)
-      const section = this.getAttribute("data-section")
-      if (section) {
-        console.log(`Navigating to ${section} section`)
-        // Add your smooth scroll logic here
-      }
     })
   })
 

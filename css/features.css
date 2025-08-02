@@ -1,0 +1,119 @@
+/* Features Section Styles - Mirrored from Mission Section */
+.features-section {
+  padding: 5rem 0;
+  background: linear-gradient(315deg, #fefefe 0%, #f8f6ff 50%, #f0ebff 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.features-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 80% 20%, rgba(168, 85, 247, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.features-title {
+  font-size: 3.8rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.features-subtitle {
+  font-size: 1.2rem;
+  color: #6b7280;
+  margin-bottom: 3rem;
+}
+
+/* Enhanced Card Styles */
+.enhanced-card {
+  background: #ffffff;
+  border-radius: 1.5rem;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  border: 1px solid #f3f4f6;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.enhanced-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.enhanced-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.enhanced-card:hover::before {
+  transform: scaleX(1);
+}
+
+.enhanced-icon-box {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+  border-radius: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.enhanced-card:hover .enhanced-icon-box {
+  background: linear-gradient(135deg, #a855f7, #ec4899);
+  transform: scale(1.1);
+}
+
+.enhanced-icon-box img {
+  width: 40px;
+  height: 40px;
+  transition: filter 0.3s ease;
+}
+
+.enhanced-card:hover .enhanced-icon-box img {
+  filter: brightness(0) invert(1);
+}
+
+.enhanced-card h5 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.enhanced-card p {
+  font-size: 1rem;
+  color: #6b7280;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+/* Responsive Design */
+
+
+@media (max-width: 767.98px) {
+
+  .features-title {
+    font-size: 2rem;
+  }
+}
