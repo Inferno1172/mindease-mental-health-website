@@ -8,7 +8,7 @@ const enhancedCardData = [
   {
     title: "Grow with Confidence", 
     content: "Build emotional resilience and develop coping strategies that empower you to face life's challenges with strength and clarity.",
-    image: "https://cdn-icons-png.flaticon.com/512/3588/3588435.png"
+    image: "https://cdn-icons-png.flaticon.com/512/2303/2303716.png"
   },
   {
     title: "Feel Better Daily",

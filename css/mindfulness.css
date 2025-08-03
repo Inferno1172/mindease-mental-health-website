@@ -15,7 +15,20 @@
               radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
   pointer-events: none;
 }
- 
+
+.mindfulness-title {
+  font-size: 3.8rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.mindfulness-subtitle {
+  font-size: 1.2rem;
+  color: #6b7280;
+  margin-bottom: 3rem;
+}
+
  .breathing-circle {
       width: 200px;
       height: 200px;

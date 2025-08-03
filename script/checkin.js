@@ -20,6 +20,11 @@ class MentalHealthCheckIn {
                 "It's okay to feel steady and calm. Not every day needs to be an emotional high or low.",
                 "Embrace the peace in feeling neutral. There's wisdom in emotional balance."
             ],
+            anxious: [
+                "Anxiety is your mind trying to protect you. Take slow, deep breaths and focus on what you can control.",
+                "You've handled difficult moments before, and you can handle this too. One step at a time.",
+                "It's okay to feel anxious. Ground yourself in the present moment - what can you see, hear, and touch right now?"
+            ],
             sad: [
                 "It's brave to acknowledge sadness. Your feelings are valid and temporary.",
                 "Sadness is part of the human experience. Be gentle with yourself today.",
@@ -29,15 +34,17 @@ class MentalHealthCheckIn {
                 "Your anger is telling you something important. Take time to understand what you need.",
                 "It's okay to feel angry. Channel this energy into positive change when you're ready.",
                 "Breathe deeply. Your feelings are valid, and you have the power to choose your response."
-            ]
+            ],
         };
 
         this.emotionEmojis = {
             excited: '🤩',
             happy: '😊',
             neutral: '😐',
+            anxious: '😰',
             sad: '😢',
-            angry: '😠'
+            angry: '😠',
+
         };
 
         this.init();
