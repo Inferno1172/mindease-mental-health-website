@@ -13,12 +13,12 @@ const enhancedCardData = [
   {
     title: "Feel Better Daily",
     content: "Discover personalized daily practices and mindfulness techniques that promote lasting positive changes in your mental well-being.",
-    image: "https://cdn-icons-png.flaticon.com/512/2936/2936760.png"
+    image: "https://cdn-icons-png.flaticon.com/512/2954/2954893.png"
   },
   {
     title: "Dependable Support",
     content: "Access compassionate, professional support whenever you need it, with resources available around the clock for your peace of mind.",
-    image: "https://cdn-icons-png.flaticon.com/512/3588/3588520.png"
+    image: "https://cdn-icons-png.flaticon.com/512/2057/2057748.png"
   }
 ];
 

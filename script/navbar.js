@@ -6,43 +6,59 @@ document.addEventListener("DOMContentLoaded", () => {
   const offcanvas = document.getElementById("mobileMenu")
   const bootstrap = window.bootstrap // Declare the bootstrap variable
 
-
-
   // Active link management for desktop
   navLinks.forEach((link) => {
     link.addEventListener("click", function (e) {
-      e.preventDefault()
-
-      // Remove active class from all links
-      navLinks.forEach((l) => l.classList.remove("active"))
-
-      // Add active class to clicked link
-      this.classList.add("active")
+      const href = this.getAttribute("href")
+      
+      // Only prevent default for internal links (like #sections or Get Started)
+      if (href === "#" || href.startsWith("#")) {
+        e.preventDefault()
+        
+        // Remove active class from all links
+        navLinks.forEach((l) => l.classList.remove("active"))
+        
+        // Add active class to clicked link
+        this.classList.add("active")
+        
+        // Handle section navigation if needed
+        const section = this.getAttribute("data-section")
+        if (section) {
+          console.log(`Navigating to ${section} section`)
+          // Add your smooth scroll logic here
+        }
+      }
+      // For external links (like about.html), let the default behavior happen
     })
   })
 
   // Active link management for mobile
   mobileNavLinks.forEach((link) => {
     link.addEventListener("click", function (e) {
-      e.preventDefault()
-
-      // Remove active class from all mobile links
-      mobileNavLinks.forEach((l) => l.classList.remove("active"))
-
-      // Add active class to clicked link
-      this.classList.add("active")
-
-      // Close offcanvas
+      const href = this.getAttribute("href")
+      
+      // Only prevent default for internal links
+      if (href === "#" || href.startsWith("#")) {
+        e.preventDefault()
+        
+        // Remove active class from all mobile links
+        mobileNavLinks.forEach((l) => l.classList.remove("active"))
+        
+        // Add active class to clicked link
+        this.classList.add("active")
+        
+        // Handle section navigation if needed
+        const section = this.getAttribute("data-section")
+        if (section) {
+          console.log(`Navigating to ${section} section`)
+          // Add your smooth scroll logic here
+        }
+      }
+      
+      // Always close offcanvas for mobile (even for external links)
       const bsOffcanvas = bootstrap.Offcanvas.getInstance(offcanvas)
       if (bsOffcanvas) {
         bsOffcanvas.hide()
-      }
-
-      // Smooth scroll to section
-      const section = this.getAttribute("data-section")
-      if (section) {
-        console.log(`Navigating to ${section} section`)
-        // Add your smooth scroll logic here
       }
     })
   })
