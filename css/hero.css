@@ -1,10 +1,9 @@
 /* Hero Section */
-.hero-section {
-  padding: 1rem 0 0 0; /* Remove bottom padding */
+.hero-section { 
+  padding-top: 13rem;
   background: linear-gradient(135deg, #fefefe 0%, #f7f3ff 100%);
   min-height: 90vh;
   display: flex;
-  align-items: center;
 }
 
 
