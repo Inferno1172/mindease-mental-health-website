@@ -204,7 +204,7 @@
 }
 
 .enhanced-card:hover .enhanced-icon-box img {
-  filter: brightness(0) invert(1);
+  filter: brightness(0) invert(1);  
 }
 
 .enhanced-card h5 {
