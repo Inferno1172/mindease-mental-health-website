@@ -1,0 +1,32 @@
+body {
+        background: linear-gradient(135deg, #f7f3ff, #ffe6f0);
+        font-family: 'Segoe UI', sans-serif;
+    }
+    .form-container {
+        background: white;
+        border-radius: 15px;
+        padding: 2rem;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+    .btn-gradient {
+        background: linear-gradient(45deg, #a347f0, #ff80ab);
+        color: white;
+        border: none;
+    }
+    .btn-gradient:hover {
+        opacity: 0.9;
+        color: white;
+    }
+    .form-control:focus {
+        border-color: #a347f0;
+        box-shadow: 0 0 0 0.2rem rgba(163, 71, 240, 0.25);
+    }
+    .char-counter {
+        font-size: 0.85rem;
+        color: gray;
+        text-align: right;
+    }
+    .range-value {
+        font-weight: bold;
+        color: #a347f0;
+    }
