@@ -1,5 +1,5 @@
-// Enhanced card data with better descriptions
-const enhancedCardData = [
+// Feature card data with better descriptions
+const featureCardData = [
   {
     title: "Reliable Insights",
     content: "Get evidence-based guidance and well-researched tools to help you make informed decisions about your mental wellness journey.",
@@ -22,14 +22,14 @@ const enhancedCardData = [
   }
 ];
 
-function renderEnhancedCards() {
-  const container = document.getElementById('enhanced-card-container');
+function renderFeatureCards() {
+  const container = document.getElementById('feature-card-container');
   if (!container) return;
   
-  container.innerHTML = enhancedCardData.map(card => `
+  container.innerHTML = featureCardData.map(card => `
     <div class="col-md-6 col-lg-3">
-      <div class="enhanced-card">
-        <div class="enhanced-icon-box">
+      <div class="feature-card">
+        <div class="feature-icon-box d-flex align-items-center justify-content-center">
           <img src="${card.image}" alt="${card.title} icon" loading="lazy">
         </div>
         <h5>${card.title}</h5>
@@ -56,7 +56,7 @@ function addScrollAnimations() {
   }, observerOptions);
 
   // Observe cards for animation
-  document.querySelectorAll('.enhanced-card').forEach(card => {
+  document.querySelectorAll('.feature-card').forEach(card => {
     card.style.opacity = '0';
     card.style.transform = 'translateY(30px)';
     card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
@@ -66,7 +66,7 @@ function addScrollAnimations() {
 
 // Initialize when DOM is loaded
 document.addEventListener('DOMContentLoaded', () => {
-  renderEnhancedCards();
+  renderFeatureCards();
   
   // Add slight delay for animations
   setTimeout(() => {

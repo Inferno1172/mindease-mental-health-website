@@ -29,6 +29,11 @@
   margin-bottom: 3rem;
 }
 
+.mindfulness-section img {
+  width: 65%;
+  border-radius: 1rem;
+}
+
  .breathing-circle {
       width: 200px;
       height: 200px;

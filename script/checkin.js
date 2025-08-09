@@ -2,7 +2,6 @@ class MentalHealthCheckIn {
     constructor() {
         this.emotionData = this.loadEmotionData();
         this.currentDate = new Date();
-        this.currentView = 'checkin';
         
         this.messages = {
             excited: [
@@ -44,7 +43,6 @@ class MentalHealthCheckIn {
             anxious: '😰',
             sad: '😢',
             angry: '😠',
-
         };
 
         this.init();
@@ -72,16 +70,25 @@ class MentalHealthCheckIn {
         this.bindEvents();
         this.renderCalendar();
         this.updateStats();
-        this.checkTodaysEmotion(); // Check if user already selected emotion today
+        this.checkTodaysEmotion();
     }
 
     bindEvents() {
-        // Navigation
-        document.querySelectorAll('#mainNav .nav-link').forEach(link => {
-            link.addEventListener('click', (e) => {
+        // Bootstrap tab events
+        const triggerTabList = document.querySelectorAll('#mainTabs button[data-bs-toggle="tab"]');
+        triggerTabList.forEach(triggerEl => {
+            const tabTrigger = new bootstrap.Tab(triggerEl);
+            
+            triggerEl.addEventListener('click', (e) => {
                 e.preventDefault();
-                const view = e.target.closest('.nav-link').dataset.view;
-                this.switchView(view);
+                const targetPane = e.target.getAttribute('data-bs-target');
+                
+                // Refresh content when switching tabs
+                if (targetPane === '#calendar-pane') {
+                    this.renderCalendar();
+                } else if (targetPane === '#stats-pane') {
+                    this.updateStats();
+                }
             });
         });
 
@@ -105,26 +112,15 @@ class MentalHealthCheckIn {
         });
     }
 
-    switchView(view) {
-        // Update navigation
-        document.querySelectorAll('#mainNav .nav-link').forEach(link => {
-            link.classList.remove('active');
-        });
-        document.querySelector(`[data-view="${view}"]`).classList.add('active');
-
-        // Update content
-        document.querySelectorAll('.view-content').forEach(content => {
-            content.classList.add('d-none');
-        });
-        document.getElementById(`${view}View`).classList.remove('d-none');
-
-        this.currentView = view;
-
-        // Refresh view-specific content
-        if (view === 'calendar') {
-            this.renderCalendar();
-        } else if (view === 'stats') {
-            this.updateStats();
+    checkTodaysEmotion() {
+        const today = new Date().toDateString();
+        const todaysEmotion = this.emotionData[today];
+        
+        if (todaysEmotion) {
+            // Highlight the selected emotion
+            document.querySelector(`[data-emotion="${todaysEmotion}"]`).classList.add('selected');
+            // Show the message
+            this.showMessage(todaysEmotion);
         }
     }
 
@@ -139,7 +135,7 @@ class MentalHealthCheckIn {
 
         // Store emotion
         this.emotionData[today] = emotion;
-        this.saveEmotionData(); // Save to localStorage
+        this.saveEmotionData();
 
         // Show message
         this.showMessage(emotion);
@@ -211,7 +207,7 @@ class MentalHealthCheckIn {
             statsHtml += `
                 <div class="d-flex justify-content-between align-items-center mb-2">
                     <span>${this.emotionEmojis[emotion]} ${emotion.charAt(0).toUpperCase() + emotion.slice(1)}</span>
-                    <span class="badge bg-primary">${count} (${percentage}%)</span>
+                    <span class="badge">${count} (${percentage}%)</span>
                 </div>
             `;
         });
@@ -240,9 +236,9 @@ class MentalHealthCheckIn {
 
         return streak;
     }
-    }
+}
 
-    // Initialize the app
-    document.addEventListener('DOMContentLoaded', () => {
+// Initialize the app
+document.addEventListener('DOMContentLoaded', () => {
     new MentalHealthCheckIn();
 });

@@ -51,6 +51,10 @@
     margin-bottom: 0.5rem;
 }
 
+.calendar {
+    background: linear-gradient(135deg, #f48fb1, #ce93d8) !important;
+}
+
 .calendar-day {
     min-height: 40px;
     border: 1px solid #dee2e6;
@@ -81,6 +85,10 @@
     animation: fadeInUp 0.5s ease-out;
 }
 
+.badge {
+    background: linear-gradient(135deg, #f48fb1, #ce93d8);
+}
+
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -101,9 +109,16 @@
     transform: translateY(-2px);
 }
 
-.nav-pills .nav-link {
+.nav-tabs .nav-link {
     border-radius: 25px;
     margin: 0 5px;
+    background: transparent; 
+    color: black;
+}
 
+.nav-tabs .nav-link.active {
+    background: linear-gradient(135deg, #f48fb1, #ce93d8);
+    border-color: transparent; 
+    color: white; 
 }
 

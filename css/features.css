@@ -22,7 +22,7 @@
   font-size: 3.8rem;
   font-weight: 700;
   color: #1f2937;
-  margin-bottom: 1rem;
+ 
 }
 
 .features-subtitle {
@@ -32,7 +32,7 @@
 }
 
 /* Enhanced Card Styles */
-.enhanced-card {
+.feature-card {
   background: #ffffff;
   border-radius: 1.5rem;
   padding: 2.5rem 1.5rem;
@@ -45,7 +45,7 @@
   overflow: hidden;
 }
 
-.enhanced-card::before {
+.feature-card::before {
   content: '';
   position: absolute;
   top: 0;
@@ -57,50 +57,47 @@
   transition: transform 0.3s ease;
 }
 
-.enhanced-card:hover {
+.feature-card:hover {
   transform: translateY(-10px);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
 }
 
-.enhanced-card:hover::before {
+.feature-card:hover::before {
   transform: scaleX(1);
 }
 
-.enhanced-icon-box {
+.feature-icon-box {
   width: 80px;
   height: 80px;
   margin: 0 auto 1.5rem;
   background: linear-gradient(135deg, #f8fafc, #e2e8f0);
   border-radius: 1.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   transition: all 0.3s ease;
 }
 
-.enhanced-card:hover .enhanced-icon-box {
+.feature-card:hover .feature-icon-box {
   background: linear-gradient(135deg, #a855f7, #ec4899);
   transform: scale(1.1);
 }
 
-.enhanced-icon-box img {
+.feature-icon-box img {
   width: 40px;
   height: 40px;
   transition: filter 0.3s ease;
 }
 
-.enhanced-card:hover .enhanced-icon-box img {
+.feature-card:hover .feature-icon-box img {
   filter: brightness(0) invert(1);
 }
 
-.enhanced-card h5 {
+.feature-card h5 {
   font-size: 1.3rem;
   font-weight: 700;
   color: #1f2937;
   margin-bottom: 1rem;
 }
 
-.enhanced-card p {
+.feature-card p {
   font-size: 1rem;
   color: #6b7280;
   line-height: 1.6;
