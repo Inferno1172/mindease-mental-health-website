@@ -149,6 +149,11 @@ body {
     margin: 0 auto 2rem;
 }
 
+.meditation-icon {
+    font-size: 3rem;
+}
+
+
 .card-custom {
     border: none;
     border-radius: 20px;
