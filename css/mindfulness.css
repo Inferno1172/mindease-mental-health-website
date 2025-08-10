@@ -1,68 +1,106 @@
+/* ===================================
+   MINDFULNESS SECTION STYLES
+   Styles for breathing exercises and mindfulness features
+   =================================== */
+
+/* ===================================
+   MINDFULNESS SECTION LAYOUT
+   =================================== */
+
+/* Main mindfulness section container */
 .mindfulness-section {
-  background: linear-gradient(135deg,#f8f6ff 50%, #f0ebff 100%);
-  position: relative;
-  overflow: hidden;
+    background: linear-gradient(135deg, #f8f6ff 50%, #f0ebff 100%);
+    position: relative;
+    overflow: hidden;
 }
 
+/* Decorative background gradient overlay */
 .mindfulness-section::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: radial-gradient(circle at 20% 80%, rgba(168, 85, 247, 0.1) 0%, transparent 50%),
-              radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
-  pointer-events: none;
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 80%, rgba(168, 85, 247, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
+    pointer-events: none;
 }
 
+/* ===================================
+   MINDFULNESS TYPOGRAPHY
+   =================================== */
+
+/* Main mindfulness section title */
 .mindfulness-title {
-  font-size: 3.8rem;
-  font-weight: 700;
-  color: #1f2937;
-  margin-bottom: 1rem;
+    font-size: 3.8rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1rem;
 }
 
+/* Mindfulness section subtitle */
 .mindfulness-subtitle {
-  font-size: 1.2rem;
-  color: #6b7280;
-  margin-bottom: 3rem;
+    font-size: 1.2rem;
+    color: #6b7280;
+    margin-bottom: 3rem;
 }
 
+/* ===================================
+   IMAGE STYLING
+   =================================== */
+
+/* Mindfulness section images */
 .mindfulness-section img {
-  width: 65%;
-  border-radius: 1rem;
+    width: 65%;
+    border-radius: 1rem;
 }
 
- .breathing-circle {
-      width: 200px;
-      height: 200px;
-      transition: all 0.3s ease;
-  }
+/* ===================================
+   BREATHING EXERCISE STYLES
+   =================================== */
 
-  .breathing-circle.inhale {
-      transform: scale(1.2);
-  }
+/* Breathing circle animation container */
+.breathing-circle {
+    width: 200px;
+    height: 200px;
+    transition: all 0.3s ease;
+}
 
-  .breathing-circle.hold {
-      transform: scale(1.1);
-  }
+/* Breathing circle - inhale state */
+.breathing-circle.inhale {
+    transform: scale(1.2);
+}
 
-  .breathing-circle.exhale {
-      transform: scale(0.9);
-  }
+/* Breathing circle - hold state */
+.breathing-circle.hold {
+    transform: scale(1.1);
+}
 
-  .step.active {
-      transform: scale(1.05);
-  }
+/* Breathing circle - exhale state */
+.breathing-circle.exhale {
+    transform: scale(0.9);
+}
 
-  .floating-particles {
-      display: none;
-  }
+/* ===================================
+   BREATHING EXERCISE STEPS
+   =================================== */
 
-  @media (max-width: 768px) {
-      .breathing-circle {
-          width: 150px;
-          height: 150px;
-      }
-  }
+/* Active step highlighting */
+.step.active {
+    transform: scale(1.05);
+}
+
+
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
+
+/* Mobile and tablet adjustments */
+@media (max-width: 768px) {
+    /* Smaller breathing circle on mobile */
+    .breathing-circle {
+        width: 150px;
+        height: 150px;
+    }
+}

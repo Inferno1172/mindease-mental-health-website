@@ -1,14 +1,26 @@
+/* ===================================
+   CAROUSEL STYLES
+   Styles for carousel component and related elements
+   =================================== */
+
+/* Base body styling with gradient background */
 body {
     background: linear-gradient(135deg, #F3E8FF 0%, #FDF2F8 100%);
     min-height: 100vh;
 }
 
+/* ===================================
+   CAROUSEL ITEM STYLES
+   =================================== */
+
+/* Main carousel item container */
 .carousel-item {
     height: 70vh;
     background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
     position: relative;
 }
 
+/* Content overlay positioning */
 .carousel-content {
     position: absolute;
     top: 50%;
@@ -19,20 +31,27 @@ body {
     z-index: 2;
 }
 
+/* Main heading styling */
 .carousel-content h2 {
     font-size: 3.5rem;
     font-weight: bold;
     margin-bottom: 1rem;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
+/* Paragraph text styling */
 .carousel-content p {
     font-size: 1.3rem;
     margin-bottom: 2rem;
     max-width: 600px;
-    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
 }
 
+/* ===================================
+   CAROUSEL BUTTON STYLES
+   =================================== */
+
+/* Primary carousel button */
 .carousel-btn {
     background: rgba(255, 255, 255, 0.9);
     color: #8B5CF6;
@@ -46,23 +65,30 @@ body {
     display: inline-block;
 }
 
+/* Button hover effects */
 .carousel-btn:hover {
     background: white;
     color: #6D28D9;
     transform: translateY(-3px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 }
 
+/* ===================================
+   CAROUSEL OVERLAY AND IMAGE STYLES
+   =================================== */
+
+/* Dark overlay for better text readability */
 .carousel-overlay {
     position: absolute;
     top: 0;
     left: 0;
     right: 0;
     bottom: 0;
-    background: rgba(0,0,0,0.4);
+    background: rgba(0, 0, 0, 0.4);
     z-index: 1;
 }
 
+/* Background image styling */
 .carousel-image {
     position: absolute;
     top: 0;
@@ -73,15 +99,22 @@ body {
     opacity: 0.3;
 }
 
+/* ===================================
+   ARTICLE SECTION STYLES
+   =================================== */
+
+/* Article section container */
 .article-section {
     padding: 5rem 0;
     margin: 2rem 0;
 }
 
+/* Alternating background for even sections */
 .article-section:nth-child(even) {
     background: rgba(255, 255, 255, 0.7);
 }
 
+/* Article section headings */
 .article-section h3 {
     color: #6D28D9;
     font-size: 2.5rem;
@@ -90,12 +123,18 @@ body {
     text-align: center;
 }
 
+/* Article content text */
 .article-content {
     font-size: 1.1rem;
     line-height: 1.8;
     color: #4B5563;
 }
 
+/* ===================================
+   ICON AND FEATURE STYLES
+   =================================== */
+
+/* Icon feature container */
 .icon-feature {
     background: linear-gradient(135deg, #8B5CF6, #EC4899);
     color: white;
@@ -109,11 +148,16 @@ body {
     margin: 0 auto 2rem;
 }
 
+/* Special meditation icon sizing */
 .meditation-icon {
     font-size: 3rem;
 }
 
+/* ===================================
+   CARD STYLES
+   =================================== */
 
+/* Custom card styling */
 .card-custom {
     border: none;
     border-radius: 20px;
@@ -122,11 +166,17 @@ body {
     background: rgba(255, 255, 255, 0.9);
 }
 
+/* Card hover effects */
 .card-custom:hover {
     transform: translateY(-10px);
     box-shadow: 0 20px 40px rgba(139, 92, 246, 0.2);
 }
 
+/* ===================================
+   SCROLL TO TOP BUTTON
+   =================================== */
+
+/* Fixed scroll to top button */
 .scroll-to-top {
     position: fixed;
     bottom: 30px;
@@ -145,29 +195,44 @@ body {
     visibility: hidden;
 }
 
+/* Show state for scroll button */
 .scroll-to-top.show {
     opacity: 1;
     visibility: visible;
 }
 
+/* Scroll button hover effects */
 .scroll-to-top:hover {
     background: #6D28D9;
     transform: translateY(-3px);
 }
 
+/* ===================================
+   GLOBAL STYLES
+   =================================== */
+
+/* Smooth scrolling behavior */
 html {
     scroll-behavior: smooth;
 }
 
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
+
+/* Mobile and tablet adjustments */
 @media (max-width: 768px) {
+    /* Smaller heading on mobile */
     .carousel-content h2 {
         font-size: 2.5rem;
     }
     
+    /* Smaller paragraph text on mobile */
     .carousel-content p {
         font-size: 1.1rem;
     }
     
+    /* Reduced carousel height on mobile */
     .carousel-item {
         height: 60vh;
     }

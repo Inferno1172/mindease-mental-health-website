@@ -1,250 +1,433 @@
+/* ===================================
+   NAVBAR STYLES
+   Navigation bar styling and responsive behavior
+   =================================== */
+
+/* ===================================
+   GLOBAL STYLES
+   =================================== */
+
+/* Smooth scrolling for entire page */
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
+/* ===================================
+   ANIMATIONS
+   =================================== */
+
+/* Pulse animation for brand icon */
 @keyframes pulse {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.1); }
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
 }
 
+/* Fade in up animation for navigation items */
 @keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(30px); }
-  to { opacity: 1; transform: translateY(0); }
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
+/* ===================================
+   NAVBAR BASE STYLES
+   =================================== */
+
+/* Main navbar styling with glassmorphism effect */
 .navbar {
-  background: linear-gradient(135deg, #9b27b0e6 0%, #7b1fa2da 100%) !important;
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 10px 25px -5px rgba(156, 39, 176, 0.15), 0 10px 10px -5px rgba(156, 39, 176, 0.08);
-  transition: all 0.3s ease;
-  padding: 1rem 0;
+    background: linear-gradient(135deg, #9b27b0e6 0%, #7b1fa2da 100%) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 25px -5px rgba(156, 39, 176, 0.15), 
+                0 10px 10px -5px rgba(156, 39, 176, 0.08);
+    transition: all 0.3s ease;
+    padding: 1rem 0;
 }
 
+/* Navbar when scrolled - more compact */
 .navbar.scrolled {
-  padding: 0.5rem 0;
-  background: linear-gradient(135deg, rgba(99, 102, 241, 0.95) 0%, rgba(79, 70, 229, 0.95) 100%) !important;
+    padding: 0.5rem 0;
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.95) 0%, rgba(79, 70, 229, 0.95) 100%) !important;
 }
 
+/* ===================================
+   NAVBAR BRAND STYLES
+   =================================== */
+
+/* Brand logo and text container */
 .navbar-brand {
-  font-size: 1.5rem;
-  font-weight: 700;
-  text-decoration: none;
-  transition: all 0.3s ease;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
 }
 
+/* Brand hover effect */
 .navbar-brand:hover {
-  transform: translateY(-2px);
+    transform: translateY(-2px);
 }
 
+/* Brand icon with pulsing animation */
 .brand-icon {
-  font-size: 1.8rem;
-  color: #ff69b4;
-  animation: pulse 2s infinite;
+    font-size: 1.8rem;
+    color: #ff69b4;
+    animation: pulse 2s infinite;
 }
 
+/* Brand text with gradient effect */
 .brand-text {
-  background: linear-gradient(45deg, #ffffff, #ff69b4);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+    background: linear-gradient(45deg, #ffffff, #ff69b4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
 }
 
+/* ===================================
+   NAVIGATION LINKS
+   =================================== */
+
+/* Base navigation link styling */
 .navbar-nav .nav-link {
-  color: #ffffff !important;
-  font-weight: 500;
-  padding: 0.75rem 1.25rem !important;
-  margin: 0 0.25rem;
-  border-radius: 0.75rem;
-  transition: all 0.3s ease;
-  position: relative;
-  overflow: hidden;
+    color: #ffffff !important;
+    font-weight: 500;
+    padding: 0.75rem 1.25rem !important;
+    margin: 0 0.25rem;
+    border-radius: 0.75rem;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
 }
 
+/* Shimmer effect on navigation links */
 .navbar-nav .nav-link::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
-  transition: left 0.5s;
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: left 0.5s;
 }
 
-.navbar-nav .nav-link:hover::before { left: 100%; }
+/* Show shimmer effect on hover */
+.navbar-nav .nav-link:hover::before {
+    left: 100%;
+}
+
+/* Navigation link hover effects */
 .navbar-nav .nav-link:hover {
-  background-color: rgba(255, 255, 255, 0.1);
-  transform: translateY(-2px);
-  color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+    color: #ffffff !important;
 }
+
+/* Active navigation link styling */
 .navbar-nav .nav-link.active {
-  background-color: rgba(255, 255, 255, 0.15);
-  color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff !important;
 }
-.navbar-nav .nav-link i { font-size: 0.9rem; opacity: 0.8; }
 
-.navbar-nav .nav-item { animation: fadeInUp 0.6s ease forwards; }
-.navbar-nav .nav-item:nth-child(1) { animation-delay: 0.1s; }
-.navbar-nav .nav-item:nth-child(2) { animation-delay: 0.2s; }
-.navbar-nav .nav-item:nth-child(3) { animation-delay: 0.3s; }
+/* Navigation link icons */
+.navbar-nav .nav-link i {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
 
+/* ===================================
+   NAVIGATION ITEM ANIMATIONS
+   =================================== */
+
+/* Staggered animation for navigation items */
+.navbar-nav .nav-item {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.navbar-nav .nav-item:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.navbar-nav .nav-item:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.navbar-nav .nav-item:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+/* ===================================
+   CTA BUTTON STYLES
+   =================================== */
+
+/* Call-to-action link styling */
 .cta-link {
-  background: linear-gradient(45deg, #81d4fa, #ff69b4) !important;
-  color: white !important;
-  font-weight: 600;
-  box-shadow: 0 4px 15px rgba(129, 212, 250, 0.3);
+    background: linear-gradient(45deg, #81d4fa, #ff69b4) !important;
+    color: white !important;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(129, 212, 250, 0.3);
 }
+
+/* CTA link hover effects */
 .cta-link:hover {
-  background: linear-gradient(45deg, #ff69b4, #81d4fa) !important;
-  transform: translateY(-3px);
-  box-shadow: 0 6px 20px rgba(129, 212, 250, 0.4);
+    background: linear-gradient(45deg, #ff69b4, #81d4fa) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(129, 212, 250, 0.4);
 }
 
+/* ===================================
+   MOBILE MENU TOGGLE
+   =================================== */
+
+/* Mobile menu toggle button */
 .navbar-toggler {
-  border: none !important;
-  padding: 0.5rem;
+    border: none !important;
+    padding: 0.5rem;
 }
+
+/* Hamburger menu container */
 .hamburger {
-  width: 24px;
-  height: 18px;
-  position: relative;
-  cursor: pointer;
+    width: 24px;
+    height: 18px;
+    position: relative;
+    cursor: pointer;
 }
+
+/* Hamburger menu lines */
 .hamburger span {
-  display: block;
-  position: absolute;
-  height: 2px;
-  width: 100%;
-  background: #ffffff;
-  border-radius: 1px;
-  opacity: 1;
-  left: 0;
-  transform: rotate(0deg);
-  transition: 0.25s ease-in-out;
+    display: block;
+    position: absolute;
+    height: 2px;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 1px;
+    opacity: 1;
+    left: 0;
+    transform: rotate(0deg);
+    transition: 0.25s ease-in-out;
 }
-.hamburger span:nth-child(1) { top: 0px; }
-.hamburger span:nth-child(2) { top: 8px; }
-.hamburger span:nth-child(3) { top: 16px; }
 
+/* Hamburger line positions */
+.hamburger span:nth-child(1) {
+    top: 0px;
+}
+
+.hamburger span:nth-child(2) {
+    top: 8px;
+}
+
+.hamburger span:nth-child(3) {
+    top: 16px;
+}
+
+/* ===================================
+   HAMBURGER ANIMATION
+   =================================== */
+
+/* Hamburger to X animation when menu is open */
 .navbar-toggler[aria-expanded="true"] .hamburger span:nth-child(1) {
-  top: 8px;
-  transform: rotate(135deg);
+    top: 8px;
+    transform: rotate(135deg);
 }
+
 .navbar-toggler[aria-expanded="true"] .hamburger span:nth-child(2) {
-  opacity: 0;
-  left: -60px;
+    opacity: 0;
+    left: -60px;
 }
+
 .navbar-toggler[aria-expanded="true"] .hamburger span:nth-child(3) {
-  top: 8px;
-  transform: rotate(-135deg);
+    top: 8px;
+    transform: rotate(-135deg);
 }
 
+/* ===================================
+   MOBILE OFFCANVAS MENU
+   =================================== */
+
+/* Mobile menu offcanvas styling */
 .offcanvas {
-  background: linear-gradient(180deg, #1f2937 0%, #111827 100%);
-  border-right: 1px solid #374151;
-  width: 320px !important;
+    background: linear-gradient(180deg, #1f2937 0%, #111827 100%);
+    border-right: 1px solid #374151;
+    width: 320px !important;
 }
+
+/* Offcanvas header styling */
 .offcanvas-header {
-  border-bottom: 1px solid #374151;
-  padding: 1.5rem;
+    border-bottom: 1px solid #374151;
+    padding: 1.5rem;
 }
-.offcanvas-title { color: #ffffff; font-size: 1.25rem; }
+
+/* Offcanvas title */
+.offcanvas-title {
+    color: #ffffff;
+    font-size: 1.25rem;
+}
+
+/* Close button styling */
 .btn-close {
-  background-color: #9ca3af;
-  opacity: 0.8;
-  border-radius: 50%;
-  padding: 0.5rem;
-  transition: all 0.3s ease;
+    background-color: #9ca3af;
+    opacity: 0.8;
+    border-radius: 50%;
+    padding: 0.5rem;
+    transition: all 0.3s ease;
 }
+
+/* Close button hover effect */
 .btn-close:hover {
-  opacity: 1;
-  transform: rotate(90deg);
+    opacity: 1;
+    transform: rotate(90deg);
 }
 
+/* ===================================
+   MOBILE NAVIGATION LINKS
+   =================================== */
+
+/* Mobile navigation link styling */
 .mobile-nav-link {
-  color: #ffffff !important;
-  padding: 1rem 1.5rem !important;
-  border-radius: 0.75rem;
-  margin-bottom: 0.5rem;
-  transition: all 0.3s ease;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  position: relative;
-  overflow: hidden;
+    color: #ffffff !important;
+    padding: 1rem 1.5rem !important;
+    border-radius: 0.75rem;
+    margin-bottom: 0.5rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
 }
+
+/* Left border accent on mobile links */
 .mobile-nav-link::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0;
-  height: 100%;
-  width: 4px;
-  background: #9c27b0;
-  transform: scaleY(0);
-  transition: transform 0.3s ease;
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 4px;
+    background: #9c27b0;
+    transform: scaleY(0);
+    transition: transform 0.3s ease;
 }
+
+/* Show border accent on hover and active */
 .mobile-nav-link:hover::before,
-.mobile-nav-link.active::before { transform: scaleY(1); }
-.mobile-link-content { display: flex; align-items: center; }
+.mobile-nav-link.active::before {
+    transform: scaleY(1);
+}
+
+/* Mobile link content container */
+.mobile-link-content {
+    display: flex;
+    align-items: center;
+}
+
+/* Mobile link icons */
 .mobile-link-content i {
-  font-size: 1.1rem;
-  margin-right: 1rem;
-  color: #9c27b0;
-  width: 20px;
-  text-align: center;
+    font-size: 1.1rem;
+    margin-right: 1rem;
+    color: #9c27b0;
+    width: 20px;
+    text-align: center;
 }
+
+/* Mobile link hover effects */
 .mobile-nav-link:hover {
-  background-color: rgba(255, 255, 255, 0.1);
-  transform: translateX(8px);
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateX(8px);
 }
+
+/* Active mobile link styling */
 .mobile-nav-link.active {
-  background-color: rgba(99, 102, 241, 0.2);
+    background-color: rgba(99, 102, 241, 0.2);
 }
-.mobile-nav-link .mobile-link-content i { color: white; }
+
+/* Mobile link icon color override */
+.mobile-nav-link .mobile-link-content i {
+    color: white;
+}
+
+/* Link arrow indicator */
 .link-arrow {
-  font-size: 0.8rem;
-  opacity: 0.6;
-  transition: all 0.3s ease;
+    font-size: 0.8rem;
+    opacity: 0.6;
+    transition: all 0.3s ease;
 }
+
+/* Arrow animation on hover */
 .mobile-nav-link:hover .link-arrow {
-  opacity: 1;
-  transform: translateX(4px);
+    opacity: 1;
+    transform: translateX(4px);
 }
+
+/* Mobile CTA button */
 .cta-mobile {
-  background: linear-gradient(45deg, #81d4fa, #ff69b4);
-  margin-top: 1rem;
+    background: linear-gradient(45deg, #81d4fa, #ff69b4);
+    margin-top: 1rem;
 }
+
+/* Mobile CTA hover effects */
 .cta-mobile:hover {
-  background: linear-gradient(45deg, #ff69b4, #81d4fa);
-  transform: translateX(8px) translateY(-2px);
+    background: linear-gradient(45deg, #ff69b4, #81d4fa);
+    transform: translateX(8px) translateY(-2px);
 }
 
+/* ===================================
+   MOBILE FOOTER
+   =================================== */
+
+/* Mobile menu footer */
 .mobile-footer {
-  padding: 1.5rem;
-  border-top: 1px solid #374151;
+    padding: 1.5rem;
+    border-top: 1px solid #374151;
 }
 
+/* Social media links in mobile menu */
 .social-link {
-  color: #9ca3af;
-  font-size: 1.2rem;
-  transition: all 0.3s ease;
-  padding: 0.7rem;
-  border-radius: 45%;
-  background-color: rgba(255, 255, 255, 0.05);
-}
-.social-link:hover {
-  color: #9c27b0;
-  background-color: rgba(99, 102, 241, 0.2);
-  transform: translateY(-2px);
+    color: #9ca3af;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    padding: 0.7rem;
+    border-radius: 45%;
+    background-color: rgba(255, 255, 255, 0.05);
 }
 
-@media (max-width: 991.98px) {
-  .navbar { padding: 0.75rem 0; }
-  .navbar-brand { font-size: 1.3rem; }
+/* Social link hover effects */
+.social-link:hover {
+    color: #9c27b0;
+    background-color: rgba(99, 102, 241, 0.2);
+    transform: translateY(-2px);
 }
+
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
+
+/* Large tablet and smaller desktop adjustments */
+@media (max-width: 991.98px) {
+    .navbar {
+        padding: 0.75rem 0;
+    }
+    
+    .navbar-brand {
+        font-size: 1.3rem;
+    }
+}
+
+/* Mobile phone adjustments */
 @media (max-width: 575.98px) {
-  .offcanvas { width: 280px !important; }
-  .mobile-nav-link { padding: 0.875rem 1rem !important; }
+    .offcanvas {
+        width: 280px !important;
+    }
+    
+    .mobile-nav-link {
+        padding: 0.875rem 1rem !important;
+    }
 }

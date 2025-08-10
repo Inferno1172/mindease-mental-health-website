@@ -1,115 +1,153 @@
-/* Features Section Styles - Mirrored from Mission Section */
+/* ===================================
+   FEATURES SECTION STYLES
+   Styles mirrored from Mission Section
+   =================================== */
+
+/* ===================================
+   FEATURES SECTION LAYOUT
+   =================================== */
+
+/* Main features section container */
 .features-section {
-  padding: 5rem 0;
-  background: linear-gradient(315deg, #fefefe 0%, #f8f6ff 50%, #f0ebff 100%);
-  position: relative;
-  overflow: hidden;
+    padding: 5rem 0;
+    background: linear-gradient(315deg, #fefefe 0%, #f8f6ff 50%, #f0ebff 100%);
+    position: relative;
+    overflow: hidden;
 }
 
+/* Decorative background gradient overlay */
 .features-section::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: radial-gradient(circle at 80% 20%, rgba(168, 85, 247, 0.1) 0%, transparent 50%),
-              radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
-  pointer-events: none;
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 80% 20%, rgba(168, 85, 247, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
+    pointer-events: none;
 }
 
+/* ===================================
+   FEATURES TYPOGRAPHY
+   =================================== */
+
+/* Main features section title */
 .features-title {
-  font-size: 3.8rem;
-  font-weight: 700;
-  color: #1f2937;
+    font-size: 3.8rem;
+    font-weight: 700;
+    color: #1f2937;
 }
 
+/* Features section subtitle */
 .features-subtitle {
-  font-size: 1.2rem;
-  color: #6b7280;
-  margin-bottom: 3rem;
+    font-size: 1.2rem;
+    color: #6b7280;
+    margin-bottom: 3rem;
 }
 
-/* Enhanced Card Styles */
+/* ===================================
+   ENHANCED CARD STYLES
+   =================================== */
+
+/* Individual feature card container */
 .feature-card {
-  background: #ffffff;
-  border-radius: 1.5rem;
-  padding: 2.5rem 1.5rem;
-  text-align: center;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-  transition: all 0.3s ease;
-  border: 1px solid #f3f4f6;
-  height: 100%;
-  position: relative;
-  overflow: hidden;
+    background: #ffffff;
+    border-radius: 1.5rem;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    border: 1px solid #f3f4f6;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
 }
 
+/* Top border accent that appears on hover */
 .feature-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 4px;
-  background: linear-gradient(135deg, #a855f7, #ec4899);
-  transform: scaleX(0);
-  transition: transform 0.3s ease;
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(135deg, #a855f7, #ec4899);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
 }
 
+/* Feature card hover effects */
 .feature-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
 }
 
+/* Show top border on hover */
 .feature-card:hover::before {
-  transform: scaleX(1);
+    transform: scaleX(1);
 }
 
+/* ===================================
+   FEATURE ICON STYLES
+   =================================== */
+
+/* Icon container box */
 .feature-icon-box {
-  width: 80px;
-  height: 80px;
-  margin: 0 auto 1.5rem;
-  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
-  border-radius: 1.5rem;
-  transition: all 0.3s ease;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1.5rem;
+    background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+    border-radius: 1.5rem;
+    transition: all 0.3s ease;
 }
 
+/* Icon box hover state with gradient and scale */
 .feature-card:hover .feature-icon-box {
-  background: linear-gradient(135deg, #a855f7, #ec4899);
-  transform: scale(1.1);
+    background: linear-gradient(135deg, #a855f7, #ec4899);
+    transform: scale(1.1);
 }
 
+/* Icon image styling */
 .feature-icon-box img {
-  width: 40px;
-  height: 40px;
-  transition: filter 0.3s ease;
+    width: 40px;
+    height: 40px;
+    transition: filter 0.3s ease;
 }
 
+/* Invert icon color on hover */
 .feature-card:hover .feature-icon-box img {
-  filter: brightness(0) invert(1);
+    filter: brightness(0) invert(1);
 }
 
+/* ===================================
+   FEATURE CARD TYPOGRAPHY
+   =================================== */
+
+/* Feature card heading */
 .feature-card h5 {
-  font-size: 1.3rem;
-  font-weight: 700;
-  color: #1f2937;
-  margin-bottom: 1rem;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1rem;
 }
 
+/* Feature card description text */
 .feature-card p {
-  font-size: 1rem;
-  color: #6b7280;
-  line-height: 1.6;
-  margin: 0;
+    font-size: 1rem;
+    color: #6b7280;
+    line-height: 1.6;
+    margin: 0;
 }
 
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
 
-/* Responsive Design */
-
-
+/* Mobile and small tablet adjustments */
 @media (max-width: 767.98px) {
-
-  .features-title {
-    font-size: 2.2rem;
-  }
+    /* Smaller title on mobile devices */
+    .features-title {
+        font-size: 2.2rem;
+    }
 }

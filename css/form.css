@@ -1,34 +1,68 @@
-body {
-        background: linear-gradient(135deg, #f7f3ff, #ffe6f0); 
-    }
+/* ===================================
+   FORM STYLES
+   Styles for mental health assessment forms
+   =================================== */
 
+/* ===================================
+   BODY AND BACKGROUND
+   =================================== */
+
+/* Page background with gradient */
+body {
+    background: linear-gradient(135deg, #f7f3ff, #ffe6f0);
+}
+
+/* ===================================
+   FORM CONTAINER STYLES
+   =================================== */
+
+/* Main form container styling */
 .form-container {
     background: white;
     border-radius: 15px;
     padding: 2rem;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
 }
 
+/* ===================================
+   FORM TYPOGRAPHY
+   =================================== */
+
+/* Form main title */
 .form-title {
-  font-size: 2.5rem;
-  font-weight: 500;
-  color: #1f2937;
+    font-size: 2.5rem;
+    font-weight: 500;
+    color: #1f2937;
 }
 
+/* Form subtitle */
 .form-subtitle {
-  font-size: 1rem;
-  color: #6b7280;
+    font-size: 1rem;
+    color: #6b7280;
 }
 
+/* ===================================
+   FORM CONTROL STYLES
+   =================================== */
+
+/* Custom focus state for form inputs */
 .form-control:focus {
     border-color: #a347f0;
     box-shadow: 0 0 0 0.2rem rgba(163, 71, 240, 0.25);
 }
+
+/* ===================================
+   HELPER TEXT AND INDICATORS
+   =================================== */
+
+/* Character counter styling */
 .char-counter {
     font-size: 0.85rem;
     color: gray;
     text-align: right;
 }
+
+/* Range slider value display */
 .range-value {
     font-weight: bold;
     color: #a347f0;

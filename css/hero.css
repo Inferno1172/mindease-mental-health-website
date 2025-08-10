@@ -1,247 +1,289 @@
-/* Hero Section */
+/* ===================================
+   HERO SECTION STYLES
+   Main landing page hero section styling
+   =================================== */
+
+/* ===================================
+   HERO SECTION LAYOUT
+   =================================== */
+
+/* Main hero section container */
 .hero-section {
-  background: linear-gradient(135deg, #fefefe 0%, #f7f3ff 100%);
-  padding: 9.5rem 0;
+    background: linear-gradient(135deg, #fefefe 0%, #f7f3ff 100%);
+    padding: 9.5rem 0;
 }
 
-/* Text Content Styling */
+/* ===================================
+   TEXT CONTENT STYLING
+   =================================== */
+
+/* Hero text container */
 .hero-text {
-  padding-right: 2rem;
+    padding-right: 2rem;
 }
 
+/* Staggered animation setup for hero elements */
 .hero-title,
 .hero-subtitle,
 .hero-cta > * {
-  animation: fadeInUp 0.6s ease-out forwards;
+    animation: fadeInUp 0.6s ease-out forwards;
 }
 
+/* Main hero title */
 .hero-title {
-  font-size: 3.7rem;
-  line-height: 1.2;
-  margin-bottom: 0;
-  color: #1a202c;
-  animation-delay: 0.1s;
+    font-size: 3.7rem;
+    line-height: 1.2;
+    margin-bottom: 0;
+    color: #1a202c;
+    animation-delay: 0.1s;
 }
 
+/* Hero subtitle text */
 .hero-subtitle {
-  font-size: 1.25rem;
-  line-height: 1.6;
-  font-weight: 400;
-  max-width: 87%;
-  color: #4a5568;
-  animation-delay: 0.2s;
+    font-size: 1.25rem;
+    line-height: 1.6;
+    font-weight: 400;
+    max-width: 87%;
+    color: #4a5568;
+    animation-delay: 0.2s;
 }
 
+/* Hero call-to-action container */
 .hero-cta {
-  animation-delay: 0.3s;
+    animation-delay: 0.3s;
 }
 
+/* ===================================
+   SPECIAL TEXT EFFECTS
+   =================================== */
+
+/* Highlighted name text with underline effect */
 .name-text {
-  color: #f48fb1;
-  position: relative;
+    color: #f48fb1;
+    position: relative;
 }
 
+/* Animated underline for name text */
 .name-text::after {
-  content: '';
-  position: absolute;
-  bottom: -4px;
-  left: 0;
-  width: 100%;
-  height: 3px;
-  background: linear-gradient(90deg, #f94f88, #ce93d8);
-  border-radius: 2px;
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #f94f88, #ce93d8);
+    border-radius: 2px;
 }
 
-/* CTA Buttons */
+/* ===================================
+   CTA BUTTON STYLES
+   =================================== */
+
+/* Base button styling for hero CTA */
 .hero-cta .btn {
-  padding: 12px 28px;
-  font-weight: 600;
-  border-radius: 25px;
-  transition: all 0.3s ease;
-  min-width: 140px; /* consistent min-width for buttons */
+    padding: 12px 28px;
+    font-weight: 600;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    min-width: 140px; /* consistent min-width for buttons */
 }
 
+/* Primary button with gradient background */
 .btn-primary {
-  background: linear-gradient(135deg, #f48fb1, #ce93d8);
-  border: none;
-  box-shadow: 0 4px 15px rgba(244, 143, 177, 0.3);
+    background: linear-gradient(135deg, #f48fb1, #ce93d8);
+    border: none;
+    box-shadow: 0 4px 15px rgba(244, 143, 177, 0.3);
 }
 
+/* Primary button hover effects */
 .btn-primary:hover {
-  box-shadow: 0 6px 20px rgba(244, 143, 177, 0.4);
+    box-shadow: 0 6px 20px rgba(244, 143, 177, 0.4);
 }
 
+/* Secondary outline button */
 .btn-outline-secondary {
-  color: #6b4e71;
-  border: 2px solid #d1c4e9;
-  transition: all 0.3s ease;
+    color: #6b4e71;
+    border: 2px solid #d1c4e9;
+    transition: all 0.3s ease;
 }
 
+/* Secondary button hover effects */
 .btn-outline-secondary:hover {
-  background: linear-gradient(135deg, #ede7f6, #fce4ec);
-  color: #4a315e;
-  border-color: transparent;
-  box-shadow: 0 4px 15px rgba(244, 143, 177, 0.174);
+    background: linear-gradient(135deg, #ede7f6, #fce4ec);
+    color: #4a315e;
+    border-color: transparent;
+    box-shadow: 0 4px 15px rgba(244, 143, 177, 0.174);
 }
 
-/* Image Content Styling */
+/* ===================================
+   IMAGE CONTENT STYLING
+   =================================== */
+
+/* Hero media container */
 .hero-media {
-  padding-left: 2rem;
+    padding-left: 2rem;
 }
 
+/* Main image container with effects */
 .image-container {
-  position: relative;
-  width: 100%;
-  max-width: 600px;
-  aspect-ratio: 16 / 10;
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow:
-    0 20px 40px rgba(0, 0, 0, 0.1),
-    0 8px 16px rgba(0, 0, 0, 0.05);
-  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
-  opacity: 0;
-  animation: fadeInUp 0.6s ease-out forwards;
-  animation-delay: 0.4s;
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    aspect-ratio: 16 / 10;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.1),
+        0 8px 16px rgba(0, 0, 0, 0.05);
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    opacity: 0;
+    animation: fadeInUp 0.6s ease-out forwards;
+    animation-delay: 0.4s;
 }
 
+/* Hero image with animation */
 .image-container img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 20px;
-  animation: autoScale 2s ease-in-out infinite;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    animation: autoScale 2s ease-in-out infinite;
 }
 
+/* Gradient overlay on hero image */
 .image-overlay {
-  position: absolute;
-  inset: 0; /* shorthand for top, right, bottom, left */
-  background: linear-gradient(
-    135deg,
-    rgba(244, 143, 177, 0.1) 0%,
-    rgba(206, 147, 216, 0.1) 100%
-  );
-  pointer-events: none;
-  border-radius: 20px;
+    position: absolute;
+    inset: 0; /* shorthand for top, right, bottom, left */
+    background: linear-gradient(
+        135deg,
+        rgba(244, 143, 177, 0.1) 0%,
+        rgba(206, 147, 216, 0.1) 100%
+    );
+    pointer-events: none;
+    border-radius: 20px;
 }
 
-/* Responsive Design */
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
 
 /* Extra small screens (up to 575px) */
 @media (max-width: 575px) {
-  .hero-section {
-    min-height: 70vh;
-    padding: 1rem 0;
-  }
+    .hero-section {
+        min-height: 70vh;
+        padding: 1rem 0;
+    }
 
-  .hero-title {
-    font-size: 2.1rem;
-    padding-top: 2rem;
-  }
+    .hero-title {
+        font-size: 2.1rem;
+        padding-top: 2rem;
+    }
 
-  .hero-subtitle {
-    font-size: 1.1rem;
-    max-width: 100%;
-  }
+    .hero-subtitle {
+        font-size: 1.1rem;
+        max-width: 100%;
+    }
 
-  .hero-text {
-    padding-right: 0;
-  }
+    .hero-text {
+        padding-right: 0;
+    }
 
-  .hero-cta .btn {
-    font-size: 0.85rem;
-    min-width: unset;
-    padding: 0.5rem 1.25rem;
-  }
+    .hero-cta .btn {
+        font-size: 0.85rem;
+        min-width: unset;
+        padding: 0.5rem 1.25rem;
+    }
 
-  .image-container {
-    max-width: 100%;
-    aspect-ratio: 16 / 9;
-  }
+    .image-container {
+        max-width: 100%;
+        aspect-ratio: 16 / 9;
+    }
 }
 
 /* Small to medium screens (575px - 990px) */
 @media (min-width: 575px) and (max-width: 990px) {
-  .hero-section {
-    padding: 2rem 0;
-    min-height: auto;
-  }
+    .hero-section {
+        padding: 2rem 0;
+        min-height: auto;
+    }
 
-  .container {
-    max-width: 85%;
-  }
+    .container {
+        max-width: 85%;
+    }
 
-  .row {
-    justify-content: center;
-  }
+    .row {
+        justify-content: center;
+    }
 
-  .image-container {
-    max-width: 450px; /* unified max-width for small/medium */
-    width: 100%;
-    margin: 0 auto;
-  }
+    .image-container {
+        max-width: 450px; /* unified max-width for small/medium */
+        width: 100%;
+        margin: 0 auto;
+    }
 
-  .hero-media {
-    text-align: center;
-    margin-bottom: 2rem;
-    padding-left: 0;
-  }
+    .hero-media {
+        text-align: center;
+        margin-bottom: 2rem;
+        padding-left: 0;
+    }
 
-  .hero-content {
-    max-width: 500px;
-    margin: 0 auto;
-    text-align: center !important;
-  }
+    .hero-content {
+        max-width: 500px;
+        margin: 0 auto;
+        text-align: center !important;
+    }
 
-  .hero-title {
-    font-size: 2.5rem;
-    line-height: 1.2;
-    margin-bottom: 1rem;
-    white-space: nowrap;
-  }
+    .hero-title {
+        font-size: 2.5rem;
+        line-height: 1.2;
+        margin-bottom: 1rem;
+        white-space: nowrap;
+    }
 
-  .hero-subtitle {
-    font-size: 1.1rem;
-    margin: 1.5rem auto;
-    max-width: 400px;
-  }
+    .hero-subtitle {
+        font-size: 1.1rem;
+        margin: 1.5rem auto;
+        max-width: 400px;
+    }
 
-  .hero-cta {
-    margin-top: 1.5rem;
-    display: flex;
-    justify-content: center;
-    gap: 1rem;
-    flex-direction: row;
-  }
+    .hero-cta {
+        margin-top: 1.5rem;
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        flex-direction: row;
+    }
 
-  .hero-cta .btn {
-    font-size: 0.95rem;
-    padding: 0.5rem 1.25rem;
-    min-width: 140px;
-  }
+    .hero-cta .btn {
+        font-size: 0.95rem;
+        padding: 0.5rem 1.25rem;
+        min-width: 140px;
+    }
 
-  .hero-cta .btn + .btn {
-    margin-left: 0;
-  }
+    .hero-cta .btn + .btn {
+        margin-left: 0;
+    }
 }
 
-/* Animations */
+/* ===================================
+   ANIMATIONS
+   =================================== */
+
+/* Fade in up animation for hero elements */
 @keyframes fadeInUp {
-  from {
-    opacity: 0;
-    transform: translateY(30px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
+/* Subtle scale animation for hero image */
 @keyframes autoScale {
-  0%, 100% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.025);
-  }
+    0%, 100% {
+        transform: scale(1);
+    }
 }

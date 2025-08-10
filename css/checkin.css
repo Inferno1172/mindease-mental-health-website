@@ -1,60 +1,91 @@
+/* ===================================
+   MENTAL HEALTH CHECK-IN STYLES
+   Styles for the daily check-in feature
+   =================================== */
+
+/* ===================================
+   CHECK-IN SECTION LAYOUT
+   =================================== */
+
+/* Main check-in section container */
 .checkin-section {
-  padding: 6rem 0;
-  background: linear-gradient(315deg, #fefefe 0%, #f8f6ff 50%, #f0ebff 100%);
-  position: relative;
-  overflow: hidden;
+    padding: 6rem 0;
+    background: linear-gradient(315deg, #fefefe 0%, #f8f6ff 50%, #f0ebff 100%);
+    position: relative;
+    overflow: hidden;
 }
 
+/* Decorative background gradient overlay */
 .checkin-section::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: radial-gradient(circle at 80% 20%, rgba(168, 85, 247, 0.1) 0%, transparent 50%),
-              radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
-  pointer-events: none;
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 80% 20%, rgba(168, 85, 247, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
+    pointer-events: none;
 }
 
+/* ===================================
+   TYPOGRAPHY STYLES
+   =================================== */
+
+/* Main section title */
 .checkin-title {
-  font-size: 3.8rem;
-  font-weight: 700;
-  color: #1f2937;
-  margin-bottom: 1rem;
+    font-size: 3.8rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1rem;
 }
 
+/* Section subtitle */
 .checkin-subtitle {
-  font-size: 1.5rem;
-  color: #6b7280;
-  margin-bottom: 3rem;
+    font-size: 1.5rem;
+    color: #6b7280;
+    margin-bottom: 3rem;
 }
 
+/* ===================================
+   EMOTION BUTTON STYLES
+   =================================== */
+
+/* Emotion selection buttons */
 .emotion-btn {
     transition: all 0.3s ease;
     border: 3px solid transparent;
     border-radius: 20px;
 }
 
+/* Emotion button hover effects */
 .emotion-btn:hover {
     transform: scale(1.1);
-    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
 
+/* Selected emotion button state */
 .emotion-btn.selected {
     border-color: #0d6efd;
     box-shadow: 0 0 20px rgba(13, 110, 253, 0.3);
 }
 
+/* Emotion emoji sizing */
 .emotion-emoji {
     font-size: 3rem;
     margin-bottom: 0.5rem;
 }
 
+/* ===================================
+   CALENDAR STYLES
+   =================================== */
+
+/* Calendar header with gradient */
 .calendar {
     background: linear-gradient(135deg, #f48fb1, #ce93d8) !important;
 }
 
+/* Individual calendar day cells */
 .calendar-day {
     min-height: 40px;
     border: 1px solid #dee2e6;
@@ -63,14 +94,17 @@
     transition: background-color 0.2s;
 }
 
+/* Calendar day hover effect */
 .calendar-day:hover {
     background-color: #f8f9fa;
 }
 
+/* Calendar days with emotion data */
 .calendar-day.has-emotion {
     position: relative;
 }
 
+/* Emotion indicator on calendar */
 .calendar-day .emotion-indicator {
     position: absolute;
     bottom: 2px;
@@ -78,6 +112,11 @@
     font-size: 0.8rem;
 }
 
+/* ===================================
+   MESSAGE AND FEEDBACK STYLES
+   =================================== */
+
+/* Message card with gradient background */
 .message-card {
     background: linear-gradient(135deg, #f48fb1, #ce93d8);
     color: white;
@@ -85,10 +124,16 @@
     animation: fadeInUp 0.5s ease-out;
 }
 
+/* Badge styling with gradient */
 .badge {
     background: linear-gradient(135deg, #f48fb1, #ce93d8);
 }
 
+/* ===================================
+   ANIMATIONS
+   =================================== */
+
+/* Fade in up animation for new elements */
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -100,25 +145,36 @@
     }
 }
 
+/* ===================================
+   STATISTICS CARDS
+   =================================== */
+
+/* Statistics card styling */
 .stats-card {
     border-radius: 15px;
     transition: transform 0.2s;
 }
 
+/* Stats card hover effect */
 .stats-card:hover {
     transform: translateY(-2px);
 }
 
+/* ===================================
+   NAVIGATION TABS
+   =================================== */
+
+/* Navigation tab links */
 .nav-tabs .nav-link {
     border-radius: 25px;
     margin: 0 5px;
-    background: transparent; 
+    background: transparent;
     color: black;
 }
 
+/* Active navigation tab styling */
 .nav-tabs .nav-link.active {
     background: linear-gradient(135deg, #f48fb1, #ce93d8);
-    border-color: transparent; 
-    color: white; 
+    border-color: transparent;
+    color: white;
 }
-
