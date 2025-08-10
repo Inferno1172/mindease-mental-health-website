@@ -68,7 +68,6 @@
 }
 
 .btn-primary:hover {
-  transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(244, 143, 177, 0.4);
 }
 
@@ -81,7 +80,6 @@
 .btn-outline-secondary:hover {
   background: linear-gradient(135deg, #ede7f6, #fce4ec);
   color: #4a315e;
-  transform: translateY(-2px);
   border-color: transparent;
   box-shadow: 0 4px 15px rgba(244, 143, 177, 0.174);
 }

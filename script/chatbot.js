@@ -37,14 +37,14 @@ document.addEventListener('DOMContentLoaded', function() {
                 const data = await response.json();
                 
                 if (data.error) {
-                    addMessage('Bot', 'Sorry, I encountered an error. Please try again.', 'bot');
+                    addMessage('Kyss', 'Sorry, I encountered an error. Please try again.', 'bot');
                 } else {
-                    addMessage('Bot', data.reply, 'bot');
+                    addMessage('Kyss', data.reply, 'bot');
                 }
             } catch (error) {
                 removeTypingIndicator();
                 console.error('Error:', error);
-                addMessage('Bot', 'Sorry, I\'m having trouble connecting. Please try again.', 'bot');
+                addMessage('Kyss', 'Sorry, I\'m having trouble connecting. Please try again.', 'bot');
             }
         });
     }
@@ -55,7 +55,7 @@ document.addEventListener('DOMContentLoaded', function() {
         
         const messageContent = `
             <div class="d-flex ${type === 'user' ? 'justify-content-end' : 'justify-content-start'}">
-                <div class="message-bubble p-3 rounded ${type === 'user' ? 'bg-primary text-white' : 'bg-light'}" style="max-width: 70%;">
+                <div class="message-bubble p-3 rounded ${type === 'user' ? 'bg-light' : 'bg-light'}" style="max-width: 70%;">
                     <div class="fw-bold mb-1">${sender}</div>
                     <div>${text}</div>
                 </div>
@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', function() {
         typingDiv.innerHTML = `
             <div class="d-flex justify-content-start">
                 <div class="message-bubble p-3 rounded bg-light" style="max-width: 70%;">
-                    <div class="fw-bold mb-1">Bot</div>
+                    <div class="fw-bold mb-1">Kyss</div>
                     <div class="typing-animation">
                         <span>.</span><span>.</span><span>.</span>
                     </div>

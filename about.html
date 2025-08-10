@@ -1,432 +1,503 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>MindEase | About</title>
-   <!-- Bootstrap CSS -->
-   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" integrity="sha256-pdY4ejLKO67E0CM2tbPtq1DJ3VGDVVdqAR6j3ZwdiE4=" crossorigin="anonymous">
-   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=self_improvement" >
-   <link rel="stylesheet" href="css/navbar.css">
-   <link rel="stylesheet" href="css/carousel.css">
-   <link rel="stylesheet" href="css/hero.css">
-
-</head>
-<body>
-  <header>
-    <nav class="navbar navbar-expand-lg navbar-dark">
-      <div class="container-fluid px-4">
-        <!-- Brand with icon -->
-        <a class="navbar-brand d-flex align-items-center ms-4" href="index.html">
-          <i class="bi bi-heart-pulse-fill me-2 brand-icon"></i>
-          <span class="brand-text">MindEase</span>
-        </a>
-        
-        <!-- Mobile toggle button -->
-        <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu">
-          <div class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
-        </button>
-        
-        <!-- Desktop navigation -->
-        <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">       
-              <a class="nav-link" href="index.html" data-section="home">
-                <i class="bi bi-house-fill me-1"></i>
-                Home
-              </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link active" href="about.html" data-section="about">
-                <i class="bi bi-info-circle-fill me-1"></i>
-                About
-              </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link cta-link" href="get-started.html" data-section="get-started">
-                <i class="bi bi-rocket-takeoff-fill me-1"></i>
-                Get Started
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
+    <!-- Meta tags for character encoding and responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindEase | About</title>
     
-    <!-- Enhanced Offcanvas for Mobile -->
-    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
-      <div class="offcanvas-header">
-        <div class="d-flex align-items-center">
-         <i class="bi bi-heart-pulse-fill me-2 brand-icon"></i>
-          <h5 class="offcanvas-title mb-0 fw-bold" id="mobileMenuLabel">MindEase</h5>
-        </div>
-        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-      </div>
-      
-      <div class="offcanvas-body">
-        <ul class="navbar-nav mt-4 mb-4">
-          <li class="nav-item mb-2">
-            <a class="nav-link mobile-nav-link" href="index.html" data-section="home">
-              <div class="mobile-link-content">
-                <i class="bi bi-house-fill"></i>
-                <span>Home</span>
-              </div>
-              <i class="bi bi-chevron-right link-arrow"></i>
-            </a>
-          </li>
-          <li class="nav-item mb-2">
-            <a class="nav-link mobile-nav-link active" href="about.html" data-section="about">
-              <div class="mobile-link-content">
-                <i class="bi bi-info-circle-fill"></i>
-                <span>About</span>
-              </div>
-              <i class="bi bi-chevron-right link-arrow"></i>
-            </a>
-          </li>
-          <li class="nav-item mb-2">
-            <a class="nav-link mobile-nav-link cta-mobile" href="get-started.html" data-section="get-started">
-              <div class="mobile-link-content">
-                <i class="bi bi-rocket-takeoff-fill"></i>
-                <span>Get Started</span>
-              </div>
-              <i class="bi bi-chevron-right link-arrow"></i>
-            </a>
-          </li>
-        </ul>
-        
-        <!-- Mobile footer -->
-        <div class="mobile-footer mt-auto pt-4">
-          <div class="text-center">
-            <div class="social-links mt-4">
-              <a href="https://x.com/" class="social-link me-3"><i class="bi bi-twitter"></i></a>
-              <a href="https://www.instagram.com/" class="social-link me-3"><i class="bi bi-instagram"></i></a>
-              <a href="#" class="social-link me-3"><i class="bi bi-facebook"></i></a>
-              <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+    <!-- External CSS frameworks and libraries -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" integrity="sha256-pdY4ejLKO67E0CM2tbPtq1DJ3VGDVVdqAR6j3ZwdiE4=" crossorigin="anonymous">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=self_improvement">
+    
+    <!-- Custom CSS files -->
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/carousel.css">
+    <link rel="stylesheet" href="css/hero.css">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="/src/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Header section containing navigation -->
+    <header>
+        <!-- Main navigation bar -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container-fluid px-4">
+                <!-- Brand logo with icon -->
+                <a class="navbar-brand d-flex align-items-center ms-4" href="index.html">
+                    <i class="bi bi-heart-pulse-fill me-2 brand-icon"></i>
+                    <span class="brand-text">MindEase</span>
+                </a>
+                
+                <!-- Mobile hamburger menu toggle button -->
+                <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu">
+                    <div class="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+                
+                <!-- Desktop navigation menu -->
+                <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html" data-section="home">
+                                <i class="bi bi-house-fill me-1"></i>
+                                Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <!-- About page is marked as active -->
+                            <a class="nav-link active" href="about.html" data-section="about">
+                                <i class="bi bi-info-circle-fill me-1"></i>
+                                About
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link cta-link" href="get-started.html" data-section="get-started">
+                                <i class="bi bi-rocket-takeoff-fill me-1"></i>
+                                Get Started
+                            </a>
+                        </li>
+                    </ul>
+                </div>
             </div>
-          </div>
+        </nav>
+        
+        <!-- Mobile offcanvas menu -->
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+            <!-- Mobile menu header -->
+            <div class="offcanvas-header">
+                <div class="d-flex align-items-center">
+                    <i class="bi bi-heart-pulse-fill me-2 brand-icon"></i>
+                    <h5 class="offcanvas-title mb-0 fw-bold" id="mobileMenuLabel">MindEase</h5>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            
+            <!-- Mobile menu body -->
+            <div class="offcanvas-body">
+                <!-- Mobile navigation links -->
+                <ul class="navbar-nav mt-4 mb-4">
+                    <li class="nav-item mb-2">
+                        <a class="nav-link mobile-nav-link" href="index.html" data-section="home">
+                            <div class="mobile-link-content">
+                                <i class="bi bi-house-fill"></i>
+                                <span>Home</span>
+                            </div>
+                            <i class="bi bi-chevron-right link-arrow"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item mb-2">
+                        <!-- About page marked as active in mobile menu -->
+                        <a class="nav-link mobile-nav-link active" href="about.html" data-section="about">
+                            <div class="mobile-link-content">
+                                <i class="bi bi-info-circle-fill"></i>
+                                <span>About</span>
+                            </div>
+                            <i class="bi bi-chevron-right link-arrow"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item mb-2">
+                        <a class="nav-link mobile-nav-link cta-mobile" href="get-started.html" data-section="get-started">
+                            <div class="mobile-link-content">
+                                <i class="bi bi-rocket-takeoff-fill"></i>
+                                <span>Get Started</span>
+                            </div>
+                            <i class="bi bi-chevron-right link-arrow"></i>
+                        </a>
+                    </li>
+                </ul>
+                
+                <!-- Mobile menu footer with social links -->
+                <div class="mobile-footer mt-auto pt-4">
+                    <div class="text-center">
+                        <div class="social-links mt-4">
+                            <a href="https://x.com/" class="social-link me-3"><i class="bi bi-twitter"></i></a>
+                            <a href="https://www.instagram.com/" class="social-link me-3"><i class="bi bi-instagram"></i></a>
+                            <a href="https://www.facebook.com/" class="social-link me-3"><i class="bi bi-facebook"></i></a>
+                            <a href="https://www.linkedin.com/feed/" class="social-link"><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-    </div>
-  </header>
-  <main>  
-      <div id="mentalHealthCarousel" class="carousel slide" data-bs-ride="carousel" style="margin-top: 76px;">
-          <div class="carousel-indicators">
-              <button type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide-to="0" class="active"></button>
-              <button type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide-to="1"></button>
-              <button type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide-to="2"></button>
-              <button type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide-to="3"></button>
-              <button type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide-to="4"></button>
-          </div>
-          
-          <div class="carousel-inner">
-              <div class="carousel-item active">
-                  <img src="src/sleep.jpg" class="carousel-image" alt="Quality Sleep">
-                  <div class="carousel-overlay"></div>
-                  <div class="carousel-content">
-                      <h2><i class="fas fa-moon me-3"></i>8 Hours of Sleep</h2>
-                      <p>Quality sleep is fundamental to mental health. Discover how proper rest can transform your emotional well-being and cognitive function.</p>
-                      <a href="#sleep-section" class="carousel-btn">
-                          <i class="fas fa-arrow-down me-2"></i>Learn About Sleep
-                      </a>
-                  </div>
-              </div>
-              <div class="carousel-item">
-                  <img src="src/exercise.jpg" class="carousel-image" alt="Physical Activity">
-                  <div class="carousel-overlay"></div>
-                  <div class="carousel-content">
-                      <h2><i class="fas fa-running me-3"></i>Be Physically Active</h2>
-                      <p>Regular exercise is a powerful tool for managing stress, anxiety, and depression while boosting your overall mood.</p>
-                      <a href="#exercise-section" class="carousel-btn">
-                          <i class="fas fa-arrow-down me-2"></i>Explore Exercise Benefits
-                      </a>
-                  </div>
-              </div>
-              <div class="carousel-item">
-                  <img src="src/meditation.jpg" class="carousel-image" alt="Mindfulness">
-                  <div class="carousel-overlay"></div>
-                  <div class="carousel-content">
-                      <h2><span class="material-symbols-outlined meditation-icon me-3" style="font-size: 4rem;  vertical-align: middle;">self_improvement</span>Practice Mindfulness</h2>
-                      <p>Mindfulness and meditation can help you stay present, reduce anxiety, and develop emotional resilience.</p>
-                      <a href="#mindfulness-section" class="carousel-btn">
-                          <i class="fas fa-arrow-down me-2"></i>Discover Mindfulness
-                      </a>
-                  </div>
-              </div>
+    </header>
+    
+    <!-- Main content area -->
+    <main>
+        <!-- Mental health tips carousel - main feature of about page -->
+        <div id="mentalHealthCarousel" class="carousel slide" data-bs-ride="carousel" style="margin-top: 76px;">
+            <!-- Carousel indicators showing current slide -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide-to="4"></button>
+            </div>
+            
+            <!-- Carousel content slides -->
+            <div class="carousel-inner">
+                <!-- Slide 1: Sleep importance -->
+                <div class="carousel-item active">
+                    <img src="src/sleep.jpg" class="carousel-image" alt="Quality Sleep - Source: Freepik">
+                    <div class="carousel-overlay"></div>
+                    <div class="carousel-content">
+                        <h2><i class="fas fa-moon me-3"></i>8 Hours of Sleep</h2>
+                        <p>Quality sleep is fundamental to mental health. Discover how proper rest can transform your emotional well-being and cognitive function.</p>
+                        <a href="#sleep-section" class="carousel-btn">
+                            <i class="fas fa-arrow-down me-2"></i>Learn About Sleep
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Slide 2: Physical activity benefits -->
+                <div class="carousel-item">
+                    <img src="src/exercise.jpg" class="carousel-image" alt="Physical Activity - Source: Freepik">
+                    <div class="carousel-overlay"></div>
+                    <div class="carousel-content">
+                        <h2><i class="fas fa-running me-3"></i>Be Physically Active</h2>
+                        <p>Regular exercise is a powerful tool for managing stress, anxiety, and depression while boosting your overall mood.</p>
+                        <a href="#exercise-section" class="carousel-btn">
+                            <i class="fas fa-arrow-down me-2"></i>Explore Exercise Benefits
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Slide 3: Mindfulness practices -->
+                <div class="carousel-item">
+                    <img src="src/meditation.jpg" class="carousel-image" alt="Meditation - Source: Freepik">
+                    <div class="carousel-overlay"></div>
+                    <div class="carousel-content">
+                        <h2>
+                            <span class="material-symbols-outlined meditation-icon me-3" style="font-size: 4rem; vertical-align: middle;">self_improvement</span>
+                            Practice Mindfulness
+                        </h2>
+                        <p>Mindfulness and meditation can help you stay present, reduce anxiety, and develop emotional resilience.</p>
+                        <a href="#mindfulness-section" class="carousel-btn">
+                            <i class="fas fa-arrow-down me-2"></i>Discover Mindfulness
+                        </a>
+                    </div>
+                </div>
 
-              <div class="carousel-item">
-                  <img src="src/socialconnections.jpeg" class="carousel-image" alt="Social Connections">
-                  <div class="carousel-overlay"></div>
-                  <div class="carousel-content">
-                      <h2><i class="fas fa-users me-3"></i>Stay Connected</h2>
-                      <p>Strong social connections are vital for mental health. Learn how to build and maintain meaningful relationships.</p>
-                      <a href="#connection-section" class="carousel-btn">
-                          <i class="fas fa-arrow-down me-2"></i>Build Connections
-                      </a>
-                  </div>
-              </div>
- 
-              <div class="carousel-item">
-                  <img src="src/nutrition.jpg" class="carousel-image" alt="Healthy Nutrition">
-                  <div class="carousel-overlay"></div>
-                  <div class="carousel-content">
-                      <h2><i class="fas fa-apple-alt me-3"></i>Eat Nutritiously</h2>
-                      <p>Your diet directly impacts your mental health. Discover foods that nourish both your body and mind.</p>
-                      <a href="#nutrition-section" class="carousel-btn">
-                          <i class="fas fa-arrow-down me-2"></i>Nutrition Guide
-                      </a>
-                  </div>
-              </div>
-          </div>
+                <!-- Slide 4: Social connections -->
+                <div class="carousel-item">
+                    <img src="src/socialconnections.jpeg" class="carousel-image" alt="Social Connections - Source: Freepik">
+                    <div class="carousel-overlay"></div>
+                    <div class="carousel-content">
+                        <h2><i class="fas fa-users me-3"></i>Stay Connected</h2>
+                        <p>Strong social connections are vital for mental health. Learn how to build and maintain meaningful relationships.</p>
+                        <a href="#connection-section" class="carousel-btn">
+                            <i class="fas fa-arrow-down me-2"></i>Build Connections
+                        </a>
+                    </div>
+                </div>
 
-          <button class="carousel-control-prev" type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide="prev">
-              <span class="carousel-control-prev-icon"></span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide="next">
-              <span class="carousel-control-next-icon"></span>
-          </button>
-      </div>
+                <!-- Slide 5: Nutrition importance -->
+                <div class="carousel-item">
+                    <img src="src/nutrition.jpg" class="carousel-image" alt="Healthy Nutrition - Source: Freepik">
+                    <div class="carousel-overlay"></div>
+                    <div class="carousel-content">
+                        <h2><i class="fas fa-apple-alt me-3"></i>Eat Nutritiously</h2>
+                        <p>Your diet directly impacts your mental health. Discover foods that nourish both your body and mind.</p>
+                        <a href="#nutrition-section" class="carousel-btn">
+                            <i class="fas fa-arrow-down me-2"></i>Nutrition Guide
+                        </a>
+                    </div>
+                </div>
+            </div>
 
-      
-      <section id="sleep-section" class="article-section">
-          <div class="container">
-              <div class="row">
-                  <div class="col-lg-8 mx-auto">
-                      <div class="icon-feature">
-                          <i class="fas fa-moon"></i>
-                      </div>
-                      <h3>The Power of Quality Sleep</h3>
-                      <div class="article-content">
-                          <p class="text-center">Sleep is not just rest—it's when your brain processes emotions, consolidates memories, and repairs itself. Poor sleep quality is strongly linked to mental health issues including depression, anxiety, and mood disorders.</p>
-                          
-                          <div class="row mt-4">
-                              <div class="col-md-6">
-                                  <div class="card card-custom p-4 h-100">
-                                      <h5 class="text-primary"><i class="fas fa-clock me-2"></i>Sleep Hygiene Tips</h5>
-                                      <ul class="list-unstyled">
-                                          <li><i class="fas fa-check text-success me-2"></i>Maintain consistent sleep schedule</li>
-                                          <li><i class="fas fa-check text-success me-2"></i>Create a relaxing bedtime routine</li>
-                                          <li><i class="fas fa-check text-success me-2"></i>Keep bedroom cool and dark</li>
-                                          <li><i class="fas fa-check text-success me-2"></i>Avoid screens before bedtime</li>
-                                      </ul>
-                                  </div>
-                              </div>
-                              <div class="col-md-6 my-4 my-md-0">
-                                  <div class="card card-custom p-4 h-100">
-                                      <h5 class="text-primary"><i class="fas fa-brain me-2"></i>Mental Health Benefits</h5>
-                                      <ul class="list-unstyled">
-                                          <li><i class="fas fa-star text-warning me-2"></i>Improved emotional regulation</li>
-                                          <li><i class="fas fa-star text-warning me-2"></i>Better stress management</li>
-                                          <li><i class="fas fa-star text-warning me-2"></i>Enhanced cognitive function</li>
-                                          <li><i class="fas fa-star text-warning me-2"></i>Reduced anxiety and depression</li>
-                                      </ul>
-                                  </div>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </section>
+            <!-- Carousel navigation controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#mentalHealthCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
 
+        <!-- Sleep section - detailed information about sleep and mental health -->
+        <section id="sleep-section" class="article-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <!-- Section icon -->
+                        <div class="icon-feature">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                        <h3>The Power of Quality Sleep</h3>
+                        <div class="article-content">
+                            <p class="text-center">Sleep is not just rest—it's when your brain processes emotions, consolidates memories, and repairs itself. Poor sleep quality is strongly linked to mental health issues including depression, anxiety, and mood disorders.</p>
+                            
+                            <!-- Sleep information cards -->
+                            <div class="row mt-4">
+                                <!-- Sleep hygiene tips -->
+                                <div class="col-md-6">
+                                    <div class="card card-custom p-4 h-100">
+                                        <h5 class="text-primary"><i class="fas fa-clock me-2"></i>Sleep Hygiene Tips</h5>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-check text-success me-2"></i>Maintain consistent sleep schedule</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Create a relaxing bedtime routine</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Keep bedroom cool and dark</li>
+                                            <li><i class="fas fa-check text-success me-2"></i>Avoid screens before bedtime</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                
+                                <!-- Mental health benefits of good sleep -->
+                                <div class="col-md-6 my-4 my-md-0">
+                                    <div class="card card-custom p-4 h-100">
+                                        <h5 class="text-primary"><i class="fas fa-brain me-2"></i>Mental Health Benefits</h5>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-star text-warning me-2"></i>Improved emotional regulation</li>
+                                            <li><i class="fas fa-star text-warning me-2"></i>Better stress management</li>
+                                            <li><i class="fas fa-star text-warning me-2"></i>Enhanced cognitive function</li>
+                                            <li><i class="fas fa-star text-warning me-2"></i>Reduced anxiety and depression</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-      <section id="exercise-section" class="article-section">
-          <div class="container">
-              <div class="row">
-                  <div class="col-lg-8 mx-auto">
-                      <div class="icon-feature">
-                          <i class="fas fa-running fs-1"></i>
-                      </div>
-                      <h3>Physical Activity for Mental Wellness</h3>
-                      <div class="article-content">
-                          <p>Exercise is one of the most effective ways to improve mental health. Physical activity releases endorphins, reduces stress hormones, and provides a natural mood boost that can be as effective as medication for mild to moderate depression.</p>
-                          
-                          <div class="row mt-4 mt-4">
-                              <div class="col-md-4">
-                                  <div class="card card-custom p-4 text-center h-100">
-                                      <i class="fas fa-heart text-danger fs-1 mb-3"></i>
-                                      <h5>Cardiovascular</h5>
-                                      <p>Running, cycling, swimming boost heart health and mood</p>
-                                  </div>
-                              </div>
-                              <div class="col-md-4 my-4 my-md-0">
-                                  <div class="card card-custom p-4 text-center h-100">
-                                      <i class="fas fa-dumbbell text-primary fs-1 mb-3"></i>
-                                      <h5>Strength Training</h5>
-                                      <p>Weight lifting builds confidence and reduces anxiety</p>
-                                  </div>
-                              </div>
-                              <div class="col-md-4">
-                                  <div class="card card-custom p-4 text-center h-100">
-                                      <i class="fas fa-leaf text-success fs-1 mb-3"></i>
-                                      <h5>Yoga & Stretching</h5>
-                                      <p>Gentle movement promotes relaxation and mindfulness</p>
-                                  </div>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </section>
+        <!-- Exercise section - physical activity benefits for mental health -->
+        <section id="exercise-section" class="article-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <!-- Section icon -->
+                        <div class="icon-feature">
+                            <i class="fas fa-running fs-1"></i>
+                        </div>
+                        <h3>Physical Activity for Mental Wellness</h3>
+                        <div class="article-content">
+                            <p>Exercise is one of the most effective ways to improve mental health. Physical activity releases endorphins, reduces stress hormones, and provides a natural mood boost that can be as effective as medication for mild to moderate depression.</p>
+                            
+                            <!-- Exercise type cards -->
+                            <div class="row mt-4 mt-4">
+                                <!-- Cardiovascular exercise -->
+                                <div class="col-md-4">
+                                    <div class="card card-custom p-4 text-center h-100">
+                                        <i class="fas fa-heart text-danger fs-1 mb-3"></i>
+                                        <h5>Cardiovascular</h5>
+                                        <p>Running, cycling, swimming boost heart health and mood</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Strength training -->
+                                <div class="col-md-4 my-4 my-md-0">
+                                    <div class="card card-custom p-4 text-center h-100">
+                                        <i class="fas fa-dumbbell text-primary fs-1 mb-3"></i>
+                                        <h5>Strength Training</h5>
+                                        <p>Weight lifting builds confidence and reduces anxiety</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Yoga and stretching -->
+                                <div class="col-md-4">
+                                    <div class="card card-custom p-4 text-center h-100">
+                                        <i class="fas fa-leaf text-success fs-1 mb-3"></i>
+                                        <h5>Yoga & Stretching</h5>
+                                        <p>Gentle movement promotes relaxation and mindfulness</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-      <section id="mindfulness-section" class="article-section">
-          <div class="container">
-              <div class="row">
-                  <div class="col-lg-8 mx-auto">
-                      <div class="icon-feature">
-                        <span class="material-symbols-outlined meditation-icon">self_improvement</span>
-                      </div>
-                      <h3>Mindfulness and Meditation</h3>
-                      <div class="article-content">
-                          <p>Mindfulness is the practice of being fully present in the moment. Research shows that regular mindfulness practice can reduce symptoms of anxiety, depression, and chronic stress while improving overall emotional well-being.</p>
-                          
-                          <div class="card card-custom p-4 mt-4">
-                              <h5 class="text-primary mb-3"><i class="fas fa-meditation me-2"></i>Simple Mindfulness Exercises</h5>
-                              <div class="row">
-                                  <div class="col-md-6 my-3 my-md-1">
-                                      <h6><i class="fas fa-wind me-2"></i>Breathing Exercise</h6>
-                                      <p>Focus on your breath for 5-10 minutes daily. Notice the sensation of air entering and leaving your body.</p>
-                                  </div>
-                                  <div class="col-md-6">
-                                      <h6><i class="fas fa-eye me-2"></i>Body Scan</h6>
-                                      <p>Systematically focus on different parts of your body, noticing any tension or sensations.</p>
-                                  </div>
-                                  <div class="col-md-6 my-3 my-md-1">
-                                      <h6><i class="fas fa-walking me-2"></i>Mindful Walking</h6>
-                                      <p>Pay attention to each step, the feeling of your feet touching the ground.</p>
-                                  </div>
-                                  <div class="col-md-6">
-                                      <h6><i class="fas fa-utensils me-2"></i>Mindful Eating</h6>
-                                      <p>Eat slowly, savoring each bite and noticing flavors, textures, and sensations.</p>
-                                  </div>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </section>
- 
-      <section id="connection-section" class="article-section">
-          <div class="container">
-              <div class="row">
-                  <div class="col-lg-8 mx-auto">
-                      <div class="icon-feature">
-                          <i class="fas fa-users"></i>
-                      </div>
-                      <h3>Building Strong Social Connections</h3>
-                      <div class="article-content">
-                          <p class="text-center">Humans are social beings, and meaningful relationships are crucial for mental health. Strong social connections can provide emotional support, reduce stress, and give life meaning and purpose.</p>
-                          
-                          <div class="row mt-4">
-                              <div class="col-md-6 my-4 my-md-1">
-                                  <div class="card card-custom p-4 h-100">
-                                      <h5 class="text-primary"><i class="fas fa-handshake me-2"></i>Building Connections</h5>
-                                      <ul class="list-unstyled">
-                                          <li><i class="fas fa-plus text-success me-2"></i>Join clubs or groups with shared interests</li>
-                                          <li><i class="fas fa-plus text-success me-2"></i>Volunteer for causes you care about</li>
-                                          <li><i class="fas fa-plus text-success me-2"></i>Attend community events</li>
-                                          <li><i class="fas fa-plus text-success me-2"></i>Take classes or workshops</li>
-                                      </ul>
-                                  </div>
-                              </div>
-                              <div class="col-md-6">
-                                  <div class="card card-custom p-4 h-100">
-                                      <h5 class="text-primary"><i class="fas fa-heart me-2"></i>Nurturing Relationships</h5>
-                                      <ul class="list-unstyled">
-                                          <li><i class="fas fa-comment text-info me-2"></i>Practice active listening</li>
-                                          <li><i class="fas fa-comment text-info me-2"></i>Show genuine interest in others</li>
-                                          <li><i class="fas fa-comment text-info me-2"></i>Be vulnerable and authentic</li>
-                                          <li><i class="fas fa-comment text-info me-2"></i>Make time for regular check-ins</li>
-                                      </ul>
-                                  </div>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </section>
+        <!-- Mindfulness section - meditation and mindfulness practices -->
+        <section id="mindfulness-section" class="article-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <!-- Section icon using Material Symbols -->
+                        <div class="icon-feature">
+                            <span class="material-symbols-outlined meditation-icon">self_improvement</span>
+                        </div>
+                        <h3>Mindfulness and Meditation</h3>
+                        <div class="article-content">
+                            <p>Mindfulness is the practice of being fully present in the moment. Research shows that regular mindfulness practice can reduce symptoms of anxiety, depression, and chronic stress while improving overall emotional well-being.</p>
+                            
+                            <!-- Mindfulness exercises card -->
+                            <div class="card card-custom p-4 mt-4">
+                                <h5 class="text-primary mb-3"><i class="fas fa-meditation me-2"></i>Simple Mindfulness Exercises</h5>
+                                <div class="row">
+                                    <!-- Breathing exercise -->
+                                    <div class="col-md-6 my-3 my-md-1">
+                                        <h6><i class="fas fa-wind me-2"></i>Breathing Exercise</h6>
+                                        <p>Focus on your breath for 5-10 minutes daily. Notice the sensation of air entering and leaving your body.</p>
+                                    </div>
+                                    
+                                    <!-- Body scan technique -->
+                                    <div class="col-md-6">
+                                        <h6><i class="fas fa-eye me-2"></i>Body Scan</h6>
+                                        <p>Systematically focus on different parts of your body, noticing any tension or sensations.</p>
+                                    </div>
+                                    
+                                    <!-- Mindful walking -->
+                                    <div class="col-md-6 my-3 my-md-1">
+                                        <h6><i class="fas fa-walking me-2"></i>Mindful Walking</h6>
+                                        <p>Pay attention to each step, the feeling of your feet touching the ground.</p>
+                                    </div>
+                                    
+                                    <!-- Mindful eating -->
+                                    <div class="col-md-6">
+                                        <h6><i class="fas fa-utensils me-2"></i>Mindful Eating</h6>
+                                        <p>Eat slowly, savoring each bite and noticing flavors, textures, and sensations.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-      <section id="nutrition-section" class="article-section">
-          <div class="container">
-              <div class="row">
-                  <div class="col-lg-8 mx-auto">
-                      <div class="icon-feature">
-                          <i class="fas fa-apple-alt"></i>
-                      </div>
-                      <h3>Nutrition for Mental Health</h3>
-                      <div class="article-content">
-                          <p class="text-center">What you eat directly affects your brain function and mood. A balanced diet rich in nutrients can help stabilize mood, improve cognitive function, and support overall mental well-being.</p>
-                          
-                          <div class="row mt-4">
-                              <div class="col-md-4">
-                                  <div class="card card-custom p-4 text-center h-100">
-                                      <i class="fas fa-fish text-info fs-1 mb-3"></i>
-                                      <h5>Omega-3 Fatty Acids</h5>
-                                      <p>Found in fish, walnuts, and flaxseeds. Support brain health and reduce inflammation.</p>
-                                  </div>
-                              </div>
-                              <div class="col-md-4 my-4 my-md-0">
-                                  <div class="card card-custom p-4 text-center h-100">
-                                      <i class="fas fa-seedling text-success fs-1 mb-3"></i>
-                                      <h5>Complex Carbohydrates</h5>
-                                      <p>Whole grains and vegetables provide steady energy and support serotonin production.</p>
-                                  </div>
-                              </div>
-                              <div class="col-md-4">
-                                  <div class="card card-custom p-4 text-center h-100">
-                                      <i class="fas fa-pills text-warning fs-1 mb-3"></i>
-                                      <h5>B Vitamins</h5>
-                                      <p>Found in leafy greens and legumes. Essential for neurotransmitter production.</p>
-                                  </div>
-                              </div>
-                          </div>
-                          
-                          <div class="card card-custom p-4 mt-4">
-                              <h5 class="text-primary mb-3"><i class="fas fa-utensils me-2"></i>Foods to Limit for Better Mental Health</h5>
-                              <div class="row">
-                                  <div class="col-md-6">
-                                      <p><i class="fas fa-times text-danger me-2"></i><strong>Processed Foods:</strong> High in additives and low in nutrients</p>
-                                      <p><i class="fas fa-times text-danger me-2"></i><strong>Excessive Sugar:</strong> Causes mood swings and energy crashes</p>
-                                  </div>
-                                  <div class="col-md-6">
-                                      <p><i class="fas fa-times text-danger me-2"></i><strong>Excessive Caffeine:</strong> Can increase anxiety and disrupt sleep</p>
-                                      <p><i class="fas fa-times text-danger me-2"></i><strong>Alcohol:</strong> Depressant that affects mood and sleep quality</p>
-                                  </div>
-                              </div>
-                          </div>
-                      </div>
-                  </div>
-              </div>
-          </div>
-      </section>
+        <!-- Social connections section - building and maintaining relationships -->
+        <section id="connection-section" class="article-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <!-- Section icon -->
+                        <div class="icon-feature">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Building Strong Social Connections</h3>
+                        <div class="article-content">
+                            <p class="text-center">Humans are social beings, and meaningful relationships are crucial for mental health. Strong social connections can provide emotional support, reduce stress, and give life meaning and purpose.</p>
+                            
+                            <!-- Social connection strategy cards -->
+                            <div class="row mt-4">
+                                <!-- Building new connections -->
+                                <div class="col-md-6 my-4 my-md-1">
+                                    <div class="card card-custom p-4 h-100">
+                                        <h5 class="text-primary"><i class="fas fa-handshake me-2"></i>Building Connections</h5>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-plus text-success me-2"></i>Join clubs or groups with shared interests</li>
+                                            <li><i class="fas fa-plus text-success me-2"></i>Volunteer for causes you care about</li>
+                                            <li><i class="fas fa-plus text-success me-2"></i>Attend community events</li>
+                                            <li><i class="fas fa-plus text-success me-2"></i>Take classes or workshops</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                
+                                <!-- Nurturing existing relationships -->
+                                <div class="col-md-6">
+                                    <div class="card card-custom p-4 h-100">
+                                        <h5 class="text-primary"><i class="fas fa-heart me-2"></i>Nurturing Relationships</h5>
+                                        <ul class="list-unstyled">
+                                            <li><i class="fas fa-comment text-info me-2"></i>Practice active listening</li>
+                                            <li><i class="fas fa-comment text-info me-2"></i>Show genuine interest in others</li>
+                                            <li><i class="fas fa-comment text-info me-2"></i>Be vulnerable and authentic</li>
+                                            <li><i class="fas fa-comment text-info me-2"></i>Make time for regular check-ins</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-      <section class="py-5">
-          <div class="container text-center">
-              <h2 class="mb-4">Ready to Start Your Mental Health Journey?</h2>
-              <p class="lead mb-4">Take the first step towards better mental well-being with MindEase</p>
-              <a href="get-started.html" class="btn btn-primary btn-lg px-5 py-3" style="border-radius: 50px; font-weight: 600;">
-                  <i class="fas fa-rocket me-2"></i>Get Started Today
-              </a>
-          </div>
-      </section>
+        <!-- Nutrition section - diet and mental health connection -->
+        <section id="nutrition-section" class="article-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <!-- Section icon -->
+                        <div class="icon-feature">
+                            <i class="fas fa-apple-alt"></i>
+                        </div>
+                        <h3>Nutrition for Mental Health</h3>
+                        <div class="article-content">
+                            <p class="text-center">What you eat directly affects your brain function and mood. A balanced diet rich in nutrients can help stabilize mood, improve cognitive function, and support overall mental well-being.</p>
+                            
+                            <!-- Nutritional benefits cards -->
+                            <div class="row mt-4">
+                                <!-- Omega-3 fatty acids -->
+                                <div class="col-md-4">
+                                    <div class="card card-custom p-4 text-center h-100">
+                                        <i class="fas fa-fish text-info fs-1 mb-3"></i>
+                                        <h5>Omega-3 Fatty Acids</h5>
+                                        <p>Found in fish, walnuts, and flaxseeds. Support brain health and reduce inflammation.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- Complex carbohydrates -->
+                                <div class="col-md-4 my-4 my-md-0">
+                                    <div class="card card-custom p-4 text-center h-100">
+                                        <i class="fas fa-seedling text-success fs-1 mb-3"></i>
+                                        <h5>Complex Carbohydrates</h5>
+                                        <p>Whole grains and vegetables provide steady energy and support serotonin production.</p>
+                                    </div>
+                                </div>
+                                
+                                <!-- B vitamins -->
+                                <div class="col-md-4">
+                                    <div class="card card-custom p-4 text-center h-100">
+                                        <i class="fas fa-pills text-warning fs-1 mb-3"></i>
+                                        <h5>B Vitamins</h5>
+                                        <p>Found in leafy greens and legumes. Essential for neurotransmitter production.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Foods to avoid card -->
+                            <div class="card card-custom p-4 mt-4">
+                                <h5 class="text-primary mb-3"><i class="fas fa-utensils me-2"></i>Foods to Limit for Better Mental Health</h5>
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <p><i class="fas fa-times text-danger me-2"></i><strong>Processed Foods:</strong> High in additives and low in nutrients</p>
+                                        <p><i class="fas fa-times text-danger me-2"></i><strong>Excessive Sugar:</strong> Causes mood swings and energy crashes</p>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <p><i class="fas fa-times text-danger me-2"></i><strong>Excessive Caffeine:</strong> Can increase anxiety and disrupt sleep</p>
+                                        <p><i class="fas fa-times text-danger me-2"></i><strong>Alcohol:</strong> Depressant that affects mood and sleep quality</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-      <button class="scroll-to-top" id="scrollToTop">
-          <i class="fas fa-arrow-up"></i>
-      </button>
+        <!-- Call-to-action section - encouraging user engagement -->
+        <section class="py-5">
+            <div class="container text-center">
+                <h2 class="mb-4">Ready to Start Your Mental Health Journey?</h2>
+                <p class="lead mb-4">Take the first step towards better mental well-being with MindEase</p>
+                <a href="get-started.html" class="btn btn-primary btn-lg px-5 py-3" style="border-radius: 50px; font-weight: 600;">
+                    <i class="fas fa-rocket me-2"></i>Get Started Today
+                </a>
+            </div>
+        </section>
+
+        <!-- Scroll to top button - appears when user scrolls down -->
+        <button class="scroll-to-top" id="scrollToTop">
+            <i class="fas fa-arrow-up"></i>
+        </button>
     </main>
 
-  <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="script/navbar.js"></script>
-  <script src="script/carousel.js"></script>
-
+    <!-- JavaScript dependencies and custom scripts -->
+    <!-- Bootstrap JavaScript for interactive components -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript scripts -->
+    <script src="script/navbar.js"></script>    <!-- Navigation functionality -->
+    <script src="script/carousel.js"></script>  <!-- Carousel behavior and interactions -->
 </body>
 </html>

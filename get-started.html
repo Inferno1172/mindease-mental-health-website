@@ -1,229 +1,381 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MindEase - Get Started</title>
+    <!-- Meta tags for character encoding and responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindEase | Get Started</title>
 
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" integrity="sha256-pdY4ejLKO67E0CM2tbPtq1DJ3VGDVVdqAR6j3ZwdiE4=" crossorigin="anonymous">
-<link rel="stylesheet" href="css/navbar.css">
-<link rel="stylesheet" href="css/form.css">
-<link rel="stylesheet" href="css/hero.css">
-<link rel="stylesheet" href="css/chatbot.css">
-
-</head>
-<body>
-<header>
-    <nav class="navbar navbar-expand-lg navbar-dark">
-      <div class="container-fluid px-4">
-        <!-- Brand with icon -->
-        <a class="navbar-brand d-flex align-items-center ms-4" href="index.html">
-          <i class="bi bi-heart-pulse-fill me-2 brand-icon"></i>
-          <span class="brand-text">MindEase</span>
-        </a>
-        
-        <!-- Mobile toggle button -->
-        <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu">
-          <div class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-          </div>
-        </button>
-        
-        <!-- Desktop navigation -->
-        <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">       
-              <a class="nav-link" href="index.html" data-section="home">
-                <i class="bi bi-house-fill me-1"></i>
-                Home
-              </a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="about.html" data-section="about">
-                <i class="bi bi-info-circle-fill me-1"></i>
-                About
-              </a>
-            </li>
-            <li class="nav-item active">
-              <a class="nav-link cta-link" href="get-started.html" data-section="get-started">
-                <i class="bi bi-rocket-takeoff-fill me-1"></i>
-                Get Started
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
+    <!-- External CSS frameworks and libraries -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" integrity="sha256-pdY4ejLKO67E0CM2tbPtq1DJ3VGDVVdqAR6j3ZwdiE4=" crossorigin="anonymous">
     
-    <!-- Enhanced Offcanvas for Mobile -->
-    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
-      <div class="offcanvas-header">
-        <div class="d-flex align-items-center">
-         <i class="bi bi-heart-pulse-fill me-2 brand-icon"></i>
-          <h5 class="offcanvas-title mb-0 fw-bold" id="mobileMenuLabel">MindEase</h5>
-        </div>
-        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-      </div>
-      
-      <div class="offcanvas-body">
-        <ul class="navbar-nav mt-4 mb-4">
-          <li class="nav-item mb-2">
-            <a class="nav-link mobile-nav-link" href="index.html" data-section="home">
-              <div class="mobile-link-content">
-                <i class="bi bi-house-fill"></i>
-                <span>Home</span>
-              </div>
-              <i class="bi bi-chevron-right link-arrow"></i>
-            </a>
-          </li>
-          <li class="nav-item mb-2">
-            <a class="nav-link mobile-nav-link" href="about.html" data-section="about">
-              <div class="mobile-link-content">
-                <i class="bi bi-info-circle-fill"></i>
-                <span>About</span>
-              </div>
-              <i class="bi bi-chevron-right link-arrow"></i>
-            </a>
-          </li>
-          <li class="nav-item mb-2">
-            <a class="nav-link mobile-nav-link cta-mobile active" href="get-started.html" data-section="get-started">
-              <div class="mobile-link-content">
-                <i class="bi bi-rocket-takeoff-fill"></i>
-                <span>Get Started</span>
-              </div>
-              <i class="bi bi-chevron-right link-arrow"></i>
-            </a>
-          </li>
-        </ul>
+    <!-- Custom CSS files -->
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/form.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+    <link rel="stylesheet" href="css/faq.css">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="/src/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <!-- Header section containing navigation -->
+    <header>
+        <!-- Main navigation bar -->
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container-fluid px-4">
+                <!-- Brand logo with icon -->
+                <a class="navbar-brand d-flex align-items-center ms-4" href="index.html">
+                    <i class="bi bi-heart-pulse-fill me-2 brand-icon"></i>
+                    <span class="brand-text">MindEase</span>
+                </a>
+                
+                <!-- Mobile hamburger menu toggle button -->
+                <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation menu">
+                    <div class="hamburger"> 
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+                
+                <!-- Desktop navigation menu -->
+                <div class="collapse navbar-collapse d-none d-lg-flex" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">       
+                            <a class="nav-link" href="index.html" data-section="home">
+                                <i class="bi bi-house-fill me-1"></i>
+                                Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html" data-section="about">
+                                <i class="bi bi-info-circle-fill me-1"></i>
+                                About
+                            </a>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link cta-link" href="get-started.html" data-section="get-started">
+                                <i class="bi bi-rocket-takeoff-fill me-1"></i>
+                                Get Started
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
         
-        <!-- Mobile footer -->
-        <div class="mobile-footer mt-auto pt-4">
-          <div class="text-center">
-            <div class="social-links mt-4">
-              <a href="https://x.com/" class="social-link me-3"><i class="bi bi-twitter"></i></a>
-              <a href="https://www.instagram.com/" class="social-link me-3"><i class="bi bi-instagram"></i></a>
-              <a href="#" class="social-link me-3"><i class="bi bi-facebook"></i></a>
-              <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+        <!-- Mobile offcanvas menu -->
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+            <!-- Mobile menu header -->
+            <div class="offcanvas-header">
+                <div class="d-flex align-items-center">
+                    <i class="bi bi-heart-pulse-fill me-2 brand-icon"></i>
+                    <h5 class="offcanvas-title mb-0 fw-bold" id="mobileMenuLabel">MindEase</h5>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </header>
-  
-    <div class="container my-5">
-    <div class="row justify-content-center">
-        <div class="col-lg-7 col-md-9">
-            <div class="form-container">
-                <h2 class="mb-4 text-center">Let’s Get Started</h2>
-                <p class="text-center text-muted mb-4">Fill out the form below so we can better understand your needs and provide the right support.</p>
-
-                <form id="mentalHealthForm" novalidate>
-                    <!-- Name -->
-                    <div class="mb-3">
-                        <label for="name" class="form-label">Full Name *</label>
-                        <input type="text" class="form-control" id="name" required>
-                        <div class="invalid-feedback">Please enter your name.</div>
-                    </div>
-
-                    <!-- Email -->
-                    <div class="mb-3">
-                        <label for="email" class="form-label">Email Address *</label>
-                        <input type="email" class="form-control" id="email" required>
-                        <div class="invalid-feedback">Please enter a valid email address.</div>
-                    </div>
-
-                    <!-- Radio: Feeling -->
-                    <div class="mb-3">
-                        <label class="form-label">How are you feeling today? *</label>
-                        <div>
-                            <div class="form-check form-check-inline">
-                                <input class="form-check-input" type="radio" name="feeling" id="calm" value="Calm" required>
-                                <label class="form-check-label" for="calm">Calm</label>
+            
+            <!-- Mobile menu body -->
+            <div class="offcanvas-body">
+                <!-- Mobile navigation links -->
+                <ul class="navbar-nav mt-4 mb-4">
+                    <li class="nav-item mb-2">
+                        <a class="nav-link mobile-nav-link" href="index.html" data-section="home">
+                            <div class="mobile-link-content">
+                                <i class="bi bi-house-fill"></i>
+                                <span>Home</span>
                             </div>
-                            <div class="form-check form-check-inline">
-                                <input class="form-check-input" type="radio" name="feeling" id="stressed" value="Stressed">
-                                <label class="form-check-label" for="stressed">Stressed</label>
+                            <i class="bi bi-chevron-right link-arrow"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item mb-2">
+                        <a class="nav-link mobile-nav-link" href="about.html" data-section="about">
+                            <div class="mobile-link-content">
+                                <i class="bi bi-info-circle-fill"></i>
+                                <span>About</span>
                             </div>
-                            <div class="form-check form-check-inline">
-                                <input class="form-check-input" type="radio" name="feeling" id="anxious" value="Anxious">
-                                <label class="form-check-label" for="anxious">Anxious</label>
+                            <i class="bi bi-chevron-right link-arrow"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item mb-2">
+                        <a class="nav-link mobile-nav-link cta-mobile active" href="get-started.html" data-section="get-started">
+                            <div class="mobile-link-content">
+                                <i class="bi bi-rocket-takeoff-fill"></i>
+                                <span>Get Started</span>
                             </div>
-                        </div>
-                        <div class="invalid-feedback">Please select how you feel.</div>
-                    </div>
-
-                    <!-- Dropdown: Topic -->
-                    <div class="mb-3">
-                        <label for="topic" class="form-label">What would you like support with? *</label>
-                        <select class="form-select" id="topic" required>
-                            <option value="">Choose an option...</option>
-                            <option>Therapy</option>
-                            <option>Anxiety</option>
-                            <option>Depression</option>
-                            <option>Stress Management</option>
-                            <option>Other</option>
-                        </select>
-                        <div class="invalid-feedback">Please select a topic.</div>
-                    </div>
-
-                    <!-- Textarea -->
-                    <div class="mb-3">
-                        <label for="details" class="form-label">Tell us more</label>
-                        <textarea class="form-control" id="details" rows="4" maxlength="500"></textarea>
-                        <div class="char-counter" id="charCounter">0 / 500</div>
-                    </div>
-
-                    <!-- Range Slider -->
-                    <div class="mb-4">
-                        <label for="stress" class="form-label">Rate your stress level:</label>
-                        <input type="range" class="form-range" min="0" max="10" value="5" id="stress">
-                        <p>Stress Level: <span class="range-value" id="stressValue">5</span></p>
-                        <div id="stressTip" class="text-muted small" style="display:none;">
-                            It sounds like things may be tough right now — you’re not alone. 💜
+                            <i class="bi bi-chevron-right link-arrow"></i>
+                        </a>
+                    </li>
+                </ul>
+                
+                <!-- Mobile menu footer with social links -->
+                <div class="mobile-footer mt-auto pt-4">
+                    <div class="text-center">
+                        <div class="social-links mt-4">
+                            <a href="https://x.com/" class="social-link me-3"><i class="bi bi-twitter"></i></a>
+                            <a href="https://www.instagram.com/" class="social-link me-3"><i class="bi bi-instagram"></i></a>
+                            <a href="https://www.facebook.com/" class="social-link me-3"><i class="bi bi-facebook"></i></a>
+                            <a href="https://www.linkedin.com/feed/" class="social-link"><i class="bi bi-linkedin"></i></a>
                         </div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Main content area -->
+    <main>
+        <!-- Registration form section -->
+        <section class="form-section">
+            <div class="container my-5">
+                <div class="row justify-content-center">
+                    <div class="col-lg-7 col-md-9">
+                        <div class="form-container">
+                            <!-- Form header -->
+                            <h2 class="form-title mb-4 text-center">Let's Get Started</h2>
+                            <p class="form-subtitle text-center text-muted mb-4">
+                                Fill out the form below so we can better understand your needs and provide the right support.
+                            </p>
 
+                            <!-- Mental health assessment form -->
+                            <form id="mentalHealthForm" novalidate>
+                                <!-- Personal information fields -->
+                                <!-- Text Input Field -->
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Full Name *</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                    <div class="invalid-feedback">Please enter your name.</div>
+                                </div>
 
-                    <!-- Checkbox -->
-                    <div class="mb-3 form-check">
-                        <input type="checkbox" class="form-check-input" id="consent" required>
-                        <label class="form-check-label" for="consent">I consent to the privacy policy</label>
-                        <div class="invalid-feedback">You must agree before submitting.</div>
+                                <!-- Email Input Field -->
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                                </div>
+
+                                <!-- Radio Button Group - Current feeling assessment -->
+                                <div class="mb-3">
+                                    <label class="form-label">How are you feeling today? *</label>
+                                    <div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="feeling" id="calm" value="Calm" required>
+                                            <label class="form-check-label" for="calm">Calm</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="feeling" id="stressed" value="Stressed">
+                                            <label class="form-check-label" for="stressed">Stressed</label>
+                                        </div>
+                                        <div class="form-check form-check-inline">
+                                            <input class="form-check-input" type="radio" name="feeling" id="anxious" value="Anxious">
+                                            <label class="form-check-label" for="anxious">Anxious</label>
+                                        </div>
+                                    </div>
+                                    <div class="invalid-feedback">Please select how you feel.</div>
+                                </div>
+
+                                <!-- Dropdown/Select Field - Support topic selection -->
+                                <div class="mb-3">
+                                    <label for="topic" class="form-label">What would you like support with? *</label>
+                                    <select class="form-select" id="topic" required>
+                                        <option value="">Choose an option...</option>
+                                        <option>Therapy</option>
+                                        <option>Anxiety</option>
+                                        <option>Depression</option>
+                                        <option>Stress Management</option>
+                                        <option>Other</option>
+                                    </select>
+                                    <div class="invalid-feedback">Please select a topic.</div>
+                                </div>
+
+                                <!-- Textarea Field - Additional details text area -->
+                                <div class="mb-3">
+                                    <label for="details" class="form-label">
+                                        Tell us more 
+                                        <span style="font-size: 0.7rem; font-weight:bold;">(optional)</span>
+                                    </label>
+                                    <textarea class="form-control" id="details" rows="4" maxlength="500"></textarea>
+                                    <div class="char-counter" id="charCounter">0 / 500</div>
+                                </div>
+
+                                <!-- Range Slider Input - Stress level assessment slider -->
+                                <div class="mb-4">
+                                    <label for="stress" class="form-label">Rate your stress level:</label>
+                                    <input type="range" class="form-range" min="0" max="10" value="5" id="stress">
+                                    <p>Stress Level: <span class="range-value" id="stressValue">5</span></p>
+                                    <div id="stressTip" class="text-muted small" style="display:none;">
+                                        It sounds like things may be tough right now — you're not alone. 💜
+                                    </div>
+                                </div>
+
+                                <!-- Checkbox Input - Privacy consent checkbox -->
+                                <div class="mb-3 form-check">
+                                    <input type="checkbox" class="form-check-input" id="consent" required>
+                                    <label class="form-check-label" for="consent">I consent to the privacy policy</label>
+                                    <div class="invalid-feedback">You must agree before submitting.</div>
+                                </div>
+
+                                <!-- Form submission button -->
+                                <button type="submit" class="btn btn-primary w-100">Submit</button>
+                            </form>            
+                        </div>
                     </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- FAQ section - Frequently Asked Questions -->
+        <section class="frequentlyAskedQuestions">
+            <div class="container my-5">
+                <!-- FAQ header -->
+                <h2 class="text-center faq-title my-4">Frequently Asked Questions</h2>
+                
+                <!-- FAQ accordion container -->
+                <div class="accordion" id="mentalHealthFAQ">
+                    <!-- Question 1: Services offered -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#question1" aria-expanded="false" aria-controls="question1">
+                                What mental health services do you offer?
+                            </button>
+                        </h2>
+                        <div id="question1" class="accordion-collapse collapse" data-bs-parent="#mentalHealthFAQ">
+                            <div class="accordion-body">
+                                We offer a range of mental health services including individual therapy, group counseling, stress management workshops, and online resources. Our team specializes in anxiety, depression, trauma, and relationship issues.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 2: When to seek help -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#question2" aria-expanded="false" aria-controls="question2">
+                                How do I know if I need professional help?
+                            </button>
+                        </h2>
+                        <div id="question2" class="accordion-collapse collapse" data-bs-parent="#mentalHealthFAQ">
+                            <div class="accordion-body">
+                                Consider seeking professional help if you're experiencing persistent feelings of sadness or anxiety, difficulty functioning in daily life, changes in sleep or appetite, or if your emotions feel overwhelming. Our self-assessment tool can also help you evaluate whether professional support might be beneficial.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 3: Confidentiality -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#question3" aria-expanded="false" aria-controls="question3">
+                                Is therapy confidential?
+                            </button>
+                        </h2>
+                        <div id="question3" class="accordion-collapse collapse" data-bs-parent="#mentalHealthFAQ">
+                            <div class="accordion-body">
+                                Yes, therapy is confidential with a few legal exceptions (such as risk of harm to yourself or others, or cases of abuse). Your therapist will explain confidentiality in detail during your first session. We take your privacy very seriously and comply with all HIPAA regulations.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 4: Duration of therapy -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#question4" aria-expanded="false" aria-controls="question4">
+                                How long does therapy typically last?
+                            </button>
+                        </h2>
+                        <div id="question4" class="accordion-collapse collapse" data-bs-parent="#mentalHealthFAQ">
+                            <div class="accordion-body">
+                                The duration of therapy varies depending on your individual needs and goals. Some people benefit from short-term therapy (8-12 sessions), while others may prefer longer-term support. Your therapist will work with you to develop a treatment plan that fits your specific situation.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 5: Online therapy availability -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#question5" aria-expanded="false" aria-controls="question5">
+                                Do you offer online therapy sessions?
+                            </button>
+                        </h2>
+                        <div id="question5" class="accordion-collapse collapse" data-bs-parent="#mentalHealthFAQ">
+                            <div class="accordion-body">
+                                Yes, we offer secure online therapy sessions through our telehealth platform. Many clients find online therapy just as effective as in-person sessions, with the added convenience of attending from home. All you need is a private space and a reliable internet connection.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Question 6: Emergency situations -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#question6" aria-expanded="false" aria-controls="question6">
+                                What should I do in a mental health emergency?
+                            </button>
+                        </h2>
+                        <div id="question6" class="accordion-collapse collapse" data-bs-parent="#mentalHealthFAQ">
+                            <div class="accordion-body">
+                                If you're experiencing a mental health emergency, please call 911 or go to your nearest emergency room. You can also contact the National Suicide Prevention Lifeline at 988 (in the U.S.) for immediate support. Our practice is not equipped to handle emergency situations.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
-                    <button type="submit" class="btn btn-primary w-100">Submit</button>
-                </form>
+    <!-- Floating chatbot access button -->
+    <button 
+        type="button" 
+        class="btn btn-primary rounded-circle p-3 shadow" 
+        style="position: fixed; bottom: 20px; right: 20px; z-index: 1050;" 
+        data-bs-toggle="modal" 
+        data-bs-target="#chatbotModal"
+        aria-label="Open chatbot">
+        <i class="bi bi-robot"></i>
+    </button>
+
+    <!-- Chatbot modal dialog -->
+    <div class="modal fade" id="chatbotModal" tabindex="-1" aria-labelledby="chatbotModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <!-- Chatbot interface -->
+                <div class="chatbot m-0">
+                    <div class="container p-0">
+                        <div class="card m-0">
+                            <!-- Chatbot header -->
+                            <div class="card-header text-white bg-primary">
+                                <span id="chatbotModalLabel">Kyss Mental Health Chatbot</span>
+                                <button type="button" class="btn-close float-end" data-bs-dismiss="modal" aria-label="Close chatbot"></button>
+                            </div>
+                            
+                            <!-- Chat messages display area -->
+                            <div class="card-body" id="chat-container" style="max-height: 400px; overflow-y: auto;">
+                                <!-- Chat messages will be populated here by JavaScript -->
+                            </div>
+                            
+                            <!-- Chat input form -->
+                            <div class="card-footer">
+                                <form id="chat-form" class="d-flex">
+                                    <input type="text" id="user-input" class="form-control me-2" placeholder="Type a message..." required>
+                                    <button type="submit" class="btn btn-primary">Send</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                  </div>
             </div>
         </div>
     </div>
-</div>
-<div class="container my-4">
-  <div class="card">
-    <div class="card-header bg-primary text-white">
-      Chatbot
-    </div>
-    <div class="card-body" id="chat-container">
-      <!-- Chat messages here -->
-    </div>
-    <div class="card-footer">
-      <form id="chat-form" class="d-flex">
-        <input type="text" id="user-input" class="form-control me-2" placeholder="Type a message...">
-        <button type="submit" class="btn btn-primary">Send</button>
-      </form>
-    </div>
-  </div>
-</div>
 
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script src="script/form.js"></script>
-<script src="script/navbar.js"></script>
-<script src="server.js"></script>
-<script src="script/chatbot.js"></script>
-
+    <!-- JavaScript dependencies and custom scripts -->
+    <!-- Bootstrap JavaScript for interactive components -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript scripts -->
+    <script src="script/form.js"></script>         <!-- Form validation and submission logic -->
+    <script src="script/navbar.js"></script>       <!-- Navigation functionality -->
+    <script src="server.js"></script>              <!-- Server communication -->
+    <script src="script/chatbot.js"></script>      <!-- Chatbot interaction logic -->
 </body>
 </html>
