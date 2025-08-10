@@ -35,7 +35,7 @@
                 
                 <!-- Mobile hamburger menu toggle button -->
                 <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Toggle navigation menu">
-                    <div class="hamburger"> 
+                    <div class="hamburger"> <!-- due to HTML5, will get an error for this as cannot have button as a parent for div -->
                         <span></span>
                         <span></span>
                         <span></span>
@@ -52,9 +52,9 @@
                             </a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="about.html" data-section="about">
+                            <a class="nav-link" href="info.html" data-section="about">
                                 <i class="bi bi-info-circle-fill me-1"></i>
-                                About
+                                Info
                             </a>
                         </li>
                         <li class="nav-item active">
@@ -93,10 +93,10 @@
                         </a>
                     </li>
                     <li class="nav-item mb-2">
-                        <a class="nav-link mobile-nav-link" href="about.html" data-section="about">
+                        <a class="nav-link mobile-nav-link" href="info.html" data-section="about">
                             <div class="mobile-link-content">
                                 <i class="bi bi-info-circle-fill"></i>
-                                <span>About</span>
+                                <span>Info</span>
                             </div>
                             <i class="bi bi-chevron-right link-arrow"></i>
                         </a>
@@ -141,29 +141,29 @@
                                 Fill out the form below so we can better understand your needs and provide the right support.
                             </p>
 
-                            <!-- Mental health assessment form -->
                             <form id="mentalHealthForm" novalidate>
-                                <!-- Personal information fields -->
-                                <!-- Text Input Field -->
+                                <!-- Full Name -->
                                 <div class="mb-3">
                                     <label for="name" class="form-label">Full Name *</label>
-                                    <input type="text" class="form-control" id="name" required>
-                                    <div class="invalid-feedback">Please enter your name.</div>
+                                    <input type="text" class="form-control" id="name" required aria-required="true"
+                                        aria-describedby="nameError">
+                                    <div class="invalid-feedback" id="nameError">Please enter your name.</div>
                                 </div>
 
-                                <!-- Email Input Field -->
+                                <!-- Email -->
                                 <div class="mb-3">
                                     <label for="email" class="form-label">Email Address *</label>
-                                    <input type="email" class="form-control" id="email" required>
-                                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                                    <input type="email" class="form-control" id="email" required aria-required="true"
+                                        aria-describedby="emailError">
+                                    <div class="invalid-feedback" id="emailError">Please enter a valid email address.</div>
                                 </div>
 
-                                <!-- Radio Button Group - Current feeling assessment -->
-                                <div class="mb-3">
-                                    <label class="form-label">How are you feeling today? *</label>
+                                <!-- Radio Buttons -->
+                                <div class="mb-3" role="radiogroup" aria-labelledby="feelingLabel">
+                                    <label id="feelingLabel" class="form-label">How are you feeling today? *</label>
                                     <div>
                                         <div class="form-check form-check-inline">
-                                            <input class="form-check-input" type="radio" name="feeling" id="calm" value="Calm" required>
+                                            <input class="form-check-input" type="radio" name="feeling" id="calm" value="Calm" required aria-required="true">
                                             <label class="form-check-label" for="calm">Calm</label>
                                         </div>
                                         <div class="form-check form-check-inline">
@@ -178,10 +178,10 @@
                                     <div class="invalid-feedback">Please select how you feel.</div>
                                 </div>
 
-                                <!-- Dropdown/Select Field - Support topic selection -->
+                                <!-- Select -->
                                 <div class="mb-3">
                                     <label for="topic" class="form-label">What would you like support with? *</label>
-                                    <select class="form-select" id="topic" required>
+                                    <select class="form-select" id="topic" required aria-required="true" aria-describedby="topicError">
                                         <option value="">Choose an option...</option>
                                         <option>Therapy</option>
                                         <option>Anxiety</option>
@@ -189,39 +189,42 @@
                                         <option>Stress Management</option>
                                         <option>Other</option>
                                     </select>
-                                    <div class="invalid-feedback">Please select a topic.</div>
+                                    <div class="invalid-feedback" id="topicError">Please select a topic.</div>
                                 </div>
 
-                                <!-- Textarea Field - Additional details text area -->
+                                <!-- Textarea -->
                                 <div class="mb-3">
                                     <label for="details" class="form-label">
                                         Tell us more 
                                         <span style="font-size: 0.7rem; font-weight:bold;">(optional)</span>
                                     </label>
-                                    <textarea class="form-control" id="details" rows="4" maxlength="500"></textarea>
-                                    <div class="char-counter" id="charCounter">0 / 500</div>
+                                    <textarea class="form-control" id="details" rows="4" maxlength="500"
+                                            aria-describedby="charCounter"></textarea>
+                                    <div class="char-counter" id="charCounter" aria-live="polite">0 / 500</div>
                                 </div>
 
-                                <!-- Range Slider Input - Stress level assessment slider -->
+                                <!-- Range Slider -->
                                 <div class="mb-4">
                                     <label for="stress" class="form-label">Rate your stress level:</label>
-                                    <input type="range" class="form-range" min="0" max="10" value="5" id="stress">
-                                    <p>Stress Level: <span class="range-value" id="stressValue">5</span></p>
+                                    <input type="range" class="form-range" min="0" max="10" value="5" id="stress"
+                                        aria-valuemin="0" aria-valuemax="10" aria-valuenow="5"
+                                        aria-describedby="stressValue stressTip">
+                                    <p>Stress Level: <span class="range-value" id="stressValue" aria-live="polite">5</span></p>
                                     <div id="stressTip" class="text-muted small" style="display:none;">
                                         It sounds like things may be tough right now — you're not alone. 💜
                                     </div>
                                 </div>
 
-                                <!-- Checkbox Input - Privacy consent checkbox -->
+                                <!-- Consent Checkbox -->
                                 <div class="mb-3 form-check">
-                                    <input type="checkbox" class="form-check-input" id="consent" required>
+                                    <input type="checkbox" class="form-check-input" id="consent" required aria-required="true" aria-describedby="consentError">
                                     <label class="form-check-label" for="consent">I consent to the privacy policy</label>
-                                    <div class="invalid-feedback">You must agree before submitting.</div>
+                                    <div class="invalid-feedback" id="consentError">You must agree before submitting.</div>
                                 </div>
 
-                                <!-- Form submission button -->
                                 <button type="submit" class="btn btn-primary w-100">Submit</button>
-                            </form>            
+                            </form>
+    
                         </div>
                     </div>
                 </div>
